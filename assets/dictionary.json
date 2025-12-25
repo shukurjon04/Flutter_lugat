@@ -1,0 +1,5012 @@
+[
+  {
+    "id": 1,
+    "uzbek": "salom",
+    "english": "hello"
+  },
+  {
+    "id": 2,
+    "uzbek": "rahmat",
+    "english": "thank you"
+  },
+  {
+    "id": 3,
+    "uzbek": "kitob",
+    "english": "book"
+  },
+  {
+    "id": 4,
+    "uzbek": "dastur",
+    "english": "program / application / software"
+  },
+  {
+    "id": 5,
+    "uzbek": "suv",
+    "english": "water"
+  },
+  {
+    "id": 6,
+    "uzbek": "oila",
+    "english": "family"
+  },
+  {
+    "id": 7,
+    "uzbek": "o'qituvchi",
+    "english": "teacher"
+  },
+  {
+    "id": 8,
+    "uzbek": "uy",
+    "english": "house / home"
+  },
+  {
+    "id": 9,
+    "uzbek": "yaxshi",
+    "english": "good / well"
+  },
+  {
+    "id": 10,
+    "uzbek": "qo'l",
+    "english": "hand / arm"
+  },
+  {
+    "id": 11,
+    "uzbek": "ko'z",
+    "english": "eye"
+  },
+  {
+    "id": 12,
+    "uzbek": "daraxt",
+    "english": "tree"
+  },
+  {
+    "id": 13,
+    "uzbek": "gul",
+    "english": "flower"
+  },
+  {
+    "id": 14,
+    "uzbek": "shahar",
+    "english": "city / town"
+  },
+  {
+    "id": 15,
+    "uzbek": "davlat",
+    "english": "country / state"
+  },
+  {
+    "id": 16,
+    "uzbek": "odam",
+    "english": "person / man"
+  },
+  {
+    "id": 17,
+    "uzbek": "ayol",
+    "english": "woman"
+  },
+  {
+    "id": 18,
+    "uzbek": "bola",
+    "english": "child / kid"
+  },
+  {
+    "id": 19,
+    "uzbek": "ovqat",
+    "english": "food"
+  },
+  {
+    "id": 20,
+    "uzbek": "non",
+    "english": "bread"
+  },
+  {
+    "id": 21,
+    "uzbek": "sut",
+    "english": "milk"
+  },
+  {
+    "id": 22,
+    "uzbek": "maktab",
+    "english": "school"
+  },
+  {
+    "id": 23,
+    "uzbek": "universitet",
+    "english": "university"
+  },
+  {
+    "id": 24,
+    "uzbek": "mashina",
+    "english": "car / automobile"
+  },
+  {
+    "id": 25,
+    "uzbek": "samolyot",
+    "english": "airplane"
+  },
+  {
+    "id": 26,
+    "uzbek": "poezd",
+    "english": "train"
+  },
+  {
+    "id": 27,
+    "uzbek": "vaqt",
+    "english": "time"
+  },
+  {
+    "id": 28,
+    "uzbek": "kun",
+    "english": "day"
+  },
+  {
+    "id": 29,
+    "uzbek": "tun",
+    "english": "night"
+  },
+  {
+    "id": 30,
+    "uzbek": "ertalab",
+    "english": "morning"
+  },
+  {
+    "id": 31,
+    "uzbek": "kechqurun",
+    "english": "evening"
+  },
+  {
+    "id": 32,
+    "uzbek": "hafta",
+    "english": "week"
+  },
+  {
+    "id": 33,
+    "uzbek": "oy",
+    "english": "month / moon"
+  },
+  {
+    "id": 34,
+    "uzbek": "yil",
+    "english": "year"
+  },
+  {
+    "id": 35,
+    "uzbek": "yoz",
+    "english": "summer"
+  },
+  {
+    "id": 36,
+    "uzbek": "qish",
+    "english": "winter"
+  },
+  {
+    "id": 37,
+    "uzbek": "bahor",
+    "english": "spring"
+  },
+  {
+    "id": 38,
+    "uzbek": "kuz",
+    "english": "autumn / fall"
+  },
+  {
+    "id": 39,
+    "uzbek": "quyosh",
+    "english": "sun"
+  },
+  {
+    "id": 40,
+    "uzbek": "shamol",
+    "english": "wind"
+  },
+  {
+    "id": 41,
+    "uzbek": "yomg'ir",
+    "english": "rain"
+  },
+  {
+    "id": 42,
+    "uzbek": "qor",
+    "english": "snow"
+  },
+  {
+    "id": 43,
+    "uzbek": "issiq",
+    "english": "hot / warm"
+  },
+  {
+    "id": 44,
+    "uzbek": "sovuq",
+    "english": "cold"
+  },
+  {
+    "id": 45,
+    "uzbek": "katta",
+    "english": "big / large"
+  },
+  {
+    "id": 46,
+    "uzbek": "kichik",
+    "english": "small / little"
+  },
+  {
+    "id": 47,
+    "uzbek": "tez",
+    "english": "fast / quick"
+  },
+  {
+    "id": 48,
+    "uzbek": "sekin",
+    "english": "slow"
+  },
+  {
+    "id": 49,
+    "uzbek": "chiroyli",
+    "english": "beautiful / nice"
+  },
+  {
+    "id": 50,
+    "uzbek": "yomon",
+    "english": "bad"
+  },
+  {
+    "id": 51,
+    "uzbek": "ko'rish",
+    "english": "to see / to look"
+  },
+  {
+    "id": 52,
+    "uzbek": "eshitish",
+    "english": "to hear / to listen"
+  },
+  {
+    "id": 53,
+    "uzbek": "yurish",
+    "english": "to walk"
+  },
+  {
+    "id": 54,
+    "uzbek": "yugurish",
+    "english": "to run"
+  },
+  {
+    "id": 55,
+    "uzbek": "o'qish",
+    "english": "to read / to study"
+  },
+  {
+    "id": 56,
+    "uzbek": "yozish",
+    "english": "to write"
+  },
+  {
+    "id": 57,
+    "uzbek": "gapirish",
+    "english": "to speak / to talk"
+  },
+  {
+    "id": 58,
+    "uzbek": "bilish",
+    "english": "to know"
+  },
+  {
+    "id": 59,
+    "uzbek": "xohlash",
+    "english": "to want"
+  },
+  {
+    "id": 60,
+    "uzbek": "sevmoq",
+    "english": "to love"
+  },
+  {
+    "id": 61,
+    "uzbek": "o'ylamoq",
+    "english": "to think"
+  },
+  {
+    "id": 62,
+    "uzbek": "qilish",
+    "english": "to do / to make"
+  },
+  {
+    "id": 63,
+    "uzbek": "borish",
+    "english": "to go"
+  },
+  {
+    "id": 64,
+    "uzbek": "kelish",
+    "english": "to come"
+  },
+  {
+    "id": 65,
+    "uzbek": "ochiq",
+    "english": "open / clear"
+  },
+  {
+    "id": 66,
+    "uzbek": "yopiq",
+    "english": "closed"
+  },
+  {
+    "id": 67,
+    "uzbek": "yangi",
+    "english": "new"
+  },
+  {
+    "id": 68,
+    "uzbek": "eski",
+    "english": "old (things)"
+  },
+  {
+    "id": 69,
+    "uzbek": "keksaygan",
+    "english": "old (people)"
+  },
+  {
+    "id": 70,
+    "uzbek": "yo'q",
+    "english": "no / absent"
+  },
+  {
+    "id": 71,
+    "uzbek": "ha",
+    "english": "yes"
+  },
+  {
+    "id": 72,
+    "uzbek": "pul",
+    "english": "money"
+  },
+  {
+    "id": 73,
+    "uzbek": "ish",
+    "english": "work / job"
+  },
+  {
+    "id": 74,
+    "uzbek": "dam olish",
+    "english": "to rest"
+  },
+  {
+    "id": 75,
+    "uzbek": "o'yin",
+    "english": "game"
+  },
+  {
+    "id": 76,
+    "uzbek": "musiqa",
+    "english": "music"
+  },
+  {
+    "id": 77,
+    "uzbek": "rang",
+    "english": "color"
+  },
+  {
+    "id": 78,
+    "uzbek": "qizil",
+    "english": "red"
+  },
+  {
+    "id": 79,
+    "uzbek": "ko'k",
+    "english": "blue"
+  },
+  {
+    "id": 80,
+    "uzbek": "yashil",
+    "english": "green"
+  },
+  {
+    "id": 81,
+    "uzbek": "sariq",
+    "english": "yellow"
+  },
+  {
+    "id": 82,
+    "uzbek": "oq",
+    "english": "white"
+  },
+  {
+    "id": 83,
+    "uzbek": "qora",
+    "english": "black"
+  },
+  {
+    "id": 84,
+    "uzbek": "jigar rang",
+    "english": "brown"
+  },
+  {
+    "id": 85,
+    "uzbek": "hamma",
+    "english": "all / everyone"
+  },
+  {
+    "id": 86,
+    "uzbek": "hech kim",
+    "english": "nobody / no one"
+  },
+  {
+    "id": 87,
+    "uzbek": "biror narsa",
+    "english": "something"
+  },
+  {
+    "id": 88,
+    "uzbek": "hech narsa",
+    "english": "nothing"
+  },
+  {
+    "id": 89,
+    "uzbek": "o'zbek",
+    "english": "Uzbek"
+  },
+  {
+    "id": 90,
+    "uzbek": "ingliz",
+    "english": "English"
+  },
+  {
+    "id": 91,
+    "uzbek": "til",
+    "english": "language / tongue"
+  },
+  {
+    "id": 92,
+    "uzbek": "do'st",
+    "english": "friend"
+  },
+  {
+    "id": 93,
+    "uzbek": "begona",
+    "english": "stranger / foreign"
+  },
+  {
+    "id": 94,
+    "uzbek": "tuz",
+    "english": "salt"
+  },
+  {
+    "id": 95,
+    "uzbek": "shakar",
+    "english": "sugar"
+  },
+  {
+    "id": 96,
+    "uzbek": "meva",
+    "english": "fruit"
+  },
+  {
+    "id": 97,
+    "uzbek": "sabzavot",
+    "english": "vegetable"
+  },
+  {
+    "id": 98,
+    "uzbek": "go'sht",
+    "english": "meat"
+  },
+  {
+    "id": 99,
+    "uzbek": "baliq",
+    "english": "fish"
+  },
+  {
+    "id": 100,
+    "uzbek": "tomoq",
+    "english": "throat"
+  },
+  {
+    "id": 101,
+    "uzbek": "bosh",
+    "english": "head"
+  },
+  {
+    "id": 102,
+    "uzbek": "tan",
+    "english": "body"
+  },
+  {
+    "id": 103,
+    "uzbek": "burun",
+    "english": "nose"
+  },
+  {
+    "id": 104,
+    "uzbek": "quloq",
+    "english": "ear"
+  },
+  {
+    "id": 105,
+    "uzbek": "oyoq",
+    "english": "leg / foot"
+  },
+  {
+    "id": 106,
+    "uzbek": "xat",
+    "english": "letter (message) / mistake"
+  },
+  {
+    "id": 107,
+    "uzbek": "telefon",
+    "english": "telephone / phone"
+  },
+  {
+    "id": 108,
+    "uzbek": "kompyuter",
+    "english": "computer"
+  },
+  {
+    "id": 109,
+    "uzbek": "internet",
+    "english": "internet"
+  },
+  {
+    "id": 110,
+    "uzbek": "qog'oz",
+    "english": "paper"
+  },
+  {
+    "id": 111,
+    "uzbek": "qalam",
+    "english": "pencil"
+  },
+  {
+    "id": 112,
+    "uzbek": "ruchka",
+    "english": "pen"
+  },
+  {
+    "id": 113,
+    "uzbek": "sumka",
+    "english": "bag"
+  },
+  {
+    "id": 114,
+    "uzbek": "yo'l",
+    "english": "road / way / path"
+  },
+  {
+    "id": 115,
+    "uzbek": "joy",
+    "english": "place"
+  },
+  {
+    "id": 116,
+    "uzbek": "osmon",
+    "english": "sky / heaven"
+  },
+  {
+    "id": 117,
+    "uzbek": "yer",
+    "english": "earth / ground"
+  },
+  {
+    "id": 118,
+    "uzbek": "tog'",
+    "english": "mountain"
+  },
+  {
+    "id": 119,
+    "uzbek": "daryo",
+    "english": "river"
+  },
+  {
+    "id": 120,
+    "uzbek": "ko'l",
+    "english": "lake"
+  },
+  {
+    "id": 121,
+    "uzbek": "sayohat",
+    "english": "travel / trip"
+  },
+  {
+    "id": 122,
+    "uzbek": "safir",
+    "english": "ambassador"
+  },
+  {
+    "id": 123,
+    "uzbek": "yig'ilish",
+    "english": "meeting / gathering"
+  },
+  {
+    "id": 124,
+    "uzbek": "qaror",
+    "english": "decision"
+  },
+  {
+    "id": 125,
+    "uzbek": "yordam",
+    "english": "help / aid"
+  },
+  {
+    "id": 126,
+    "uzbek": "buyuk",
+    "english": "great / majestic"
+  },
+  {
+    "id": 127,
+    "uzbek": "shoshilish",
+    "english": "to hurry / to rush"
+  },
+  {
+    "id": 128,
+    "uzbek": "kutish",
+    "english": "to wait"
+  },
+  {
+    "id": 129,
+    "uzbek": "eshik",
+    "english": "door"
+  },
+  {
+    "id": 130,
+    "uzbek": "deraza",
+    "english": "window"
+  },
+  {
+    "id": 131,
+    "uzbek": "stol",
+    "english": "table / desk"
+  },
+  {
+    "id": 132,
+    "uzbek": "stul",
+    "english": "chair"
+  },
+  {
+    "id": 133,
+    "uzbek": "uyqu",
+    "english": "sleep"
+  },
+  {
+    "id": 134,
+    "uzbek": "tush",
+    "english": "dream"
+  },
+  {
+    "id": 135,
+    "uzbek": "sevgi",
+    "english": "love"
+  },
+  {
+    "id": 136,
+    "uzbek": "nafrat",
+    "english": "hatred"
+  },
+  {
+    "id": 137,
+    "uzbek": "qo'rquv",
+    "english": "fear"
+  },
+  {
+    "id": 138,
+    "uzbek": "xursand",
+    "english": "happy / joyful"
+  },
+  {
+    "id": 139,
+    "uzbek": "g'amgin",
+    "english": "sad"
+  },
+  {
+    "id": 140,
+    "uzbek": "jahl",
+    "english": "anger"
+  },
+  {
+    "id": 141,
+    "uzbek": "kulish",
+    "english": "to laugh"
+  },
+  {
+    "id": 142,
+    "uzbek": "yig'lash",
+    "english": "to cry"
+  },
+  {
+    "id": 143,
+    "uzbek": "hayot",
+    "english": "life"
+  },
+  {
+    "id": 144,
+    "uzbek": "o'lim",
+    "english": "death"
+  },
+  {
+    "id": 145,
+    "uzbek": "taqdir",
+    "english": "fate / destiny"
+  },
+  {
+    "id": 146,
+    "uzbek": "qonun",
+    "english": "law / rule"
+  },
+  {
+    "id": 147,
+    "uzbek": "adolat",
+    "english": "justice"
+  },
+  {
+    "id": 148,
+    "uzbek": "tinchlik",
+    "english": "peace"
+  },
+  {
+    "id": 149,
+    "uzbek": "urush",
+    "english": "war"
+  },
+  {
+    "id": 150,
+    "uzbek": "asker",
+    "english": "soldier"
+  },
+  {
+    "id": 151,
+    "uzbek": "jurnalist",
+    "english": "journalist"
+  },
+  {
+    "id": 152,
+    "uzbek": "doktor",
+    "english": "doctor"
+  },
+  {
+    "id": 153,
+    "uzbek": "muhandis",
+    "english": "engineer"
+  },
+  {
+    "id": 154,
+    "uzbek": "fermer",
+    "english": "farmer"
+  },
+  {
+    "id": 155,
+    "uzbek": "xizmat",
+    "english": "service"
+  },
+  {
+    "id": 156,
+    "uzbek": "savol",
+    "english": "question"
+  },
+  {
+    "id": 157,
+    "uzbek": "javob",
+    "english": "answer"
+  },
+  {
+    "id": 158,
+    "uzbek": "fikr",
+    "english": "opinion / idea"
+  },
+  {
+    "id": 159,
+    "uzbek": "muammo",
+    "english": "problem"
+  },
+  {
+    "id": 160,
+    "uzbek": "yechim",
+    "english": "solution"
+  },
+  {
+    "id": 161,
+    "uzbek": "g'alaba",
+    "english": "victory"
+  },
+  {
+    "id": 162,
+    "uzbek": "mag'lubiyat",
+    "english": "defeat"
+  },
+  {
+    "id": 163,
+    "uzbek": "sharaf",
+    "english": "honor"
+  },
+  {
+    "id": 164,
+    "uzbek": "ayb",
+    "english": "fault / guilt"
+  },
+  {
+    "id": 165,
+    "uzbek": "xato",
+    "english": "mistake / error"
+  },
+  {
+    "id": 166,
+    "uzbek": "to'g'ri",
+    "english": "correct / straight"
+  },
+  {
+    "id": 167,
+    "uzbek": "noto'g'ri",
+    "english": "incorrect / wrong"
+  },
+  {
+    "id": 168,
+    "uzbek": "tayyor",
+    "english": "ready"
+  },
+  {
+    "id": 169,
+    "uzbek": "charchagan",
+    "english": "tired"
+  },
+  {
+    "id": 170,
+    "uzbek": "quvvat",
+    "english": "energy / power"
+  },
+  {
+    "id": 171,
+    "uzbek": "yordamchi",
+    "english": "assistant / helper"
+  },
+  {
+    "id": 172,
+    "uzbek": "boshliq",
+    "english": "boss / chief"
+  },
+  {
+    "id": 173,
+    "uzbek": "menga",
+    "english": "to me"
+  },
+  {
+    "id": 174,
+    "uzbek": "senga",
+    "english": "to you"
+  },
+  {
+    "id": 175,
+    "uzbek": "unga",
+    "english": "to him/her/it"
+  },
+  {
+    "id": 176,
+    "uzbek": "bizga",
+    "english": "to us"
+  },
+  {
+    "id": 177,
+    "uzbek": "sizga",
+    "english": "to you (plural/polite)"
+  },
+  {
+    "id": 178,
+    "uzbek": "ularga",
+    "english": "to them"
+  },
+  {
+    "id": 179,
+    "uzbek": "kim",
+    "english": "who"
+  },
+  {
+    "id": 180,
+    "uzbek": "nima",
+    "english": "what"
+  },
+  {
+    "id": 181,
+    "uzbek": "qayer",
+    "english": "where"
+  },
+  {
+    "id": 182,
+    "uzbek": "qachon",
+    "english": "when"
+  },
+  {
+    "id": 183,
+    "uzbek": "qanday",
+    "english": "how"
+  },
+  {
+    "id": 184,
+    "uzbek": "nega",
+    "english": "why"
+  },
+  {
+    "id": 185,
+    "uzbek": "qaysi",
+    "english": "which"
+  },
+  {
+    "id": 186,
+    "uzbek": "qancha",
+    "english": "how much / how many"
+  },
+  {
+    "id": 187,
+    "uzbek": "boshlash",
+    "english": "to start / to begin"
+  },
+  {
+    "id": 188,
+    "uzbek": "tugatish",
+    "english": "to finish / to end"
+  },
+  {
+    "id": 189,
+    "uzbek": "o'zgartirish",
+    "english": "to change / to modify"
+  },
+  {
+    "id": 190,
+    "uzbek": "saqlash",
+    "english": "to save / to keep"
+  },
+  {
+    "id": 191,
+    "uzbek": "topish",
+    "english": "to find"
+  },
+  {
+    "id": 192,
+    "uzbek": "yo'qotish",
+    "english": "to lose"
+  },
+  {
+    "id": 193,
+    "uzbek": "berish",
+    "english": "to give"
+  },
+  {
+    "id": 194,
+    "uzbek": "olish",
+    "english": "to take / to receive"
+  },
+  {
+    "id": 195,
+    "uzbek": "qo'yish",
+    "english": "to put / to place"
+  },
+  {
+    "id": 196,
+    "uzbek": "turish",
+    "english": "to stand / to get up"
+  },
+  {
+    "id": 197,
+    "uzbek": "o'tirish",
+    "english": "to sit down"
+  },
+  {
+    "id": 198,
+    "uzbek": "yotish",
+    "english": "to lie down"
+  },
+  {
+    "id": 199,
+    "uzbek": "uylanmoq",
+    "english": "to marry (for man)"
+  },
+  {
+    "id": 200,
+    "uzbek": "turmushga chiqmoq",
+    "english": "to marry (for woman)"
+  },
+  {
+    "id": 201,
+    "uzbek": "chaqirmoq",
+    "english": "to call / to invite"
+  },
+  {
+    "id": 202,
+    "uzbek": "javob bermoq",
+    "english": "to answer / to respond"
+  },
+  {
+    "id": 203,
+    "uzbek": "qo'shiq",
+    "english": "song"
+  },
+  {
+    "id": 204,
+    "uzbek": "raqs",
+    "english": "dance"
+  },
+  {
+    "id": 205,
+    "uzbek": "sport",
+    "english": "sport"
+  },
+  {
+    "id": 206,
+    "uzbek": "futbol",
+    "english": "football / soccer"
+  },
+  {
+    "id": 207,
+    "uzbek": "basketbol",
+    "english": "basketball"
+  },
+  {
+    "id": 208,
+    "uzbek": "suzish",
+    "english": "to swim / swimming"
+  },
+  {
+    "id": 209,
+    "uzbek": "televizor",
+    "english": "television / TV"
+  },
+  {
+    "id": 210,
+    "uzbek": "kino",
+    "english": "cinema / movie"
+  },
+  {
+    "id": 211,
+    "uzbek": "teatr",
+    "english": "theater"
+  },
+  {
+    "id": 212,
+    "uzbek": "gazeta",
+    "english": "newspaper"
+  },
+  {
+    "id": 213,
+    "uzbek": "jurnal",
+    "english": "magazine"
+  },
+  {
+    "id": 214,
+    "uzbek": "ko'cha",
+    "english": "street"
+  },
+  {
+    "id": 215,
+    "uzbek": "qishloq",
+    "english": "village"
+  },
+  {
+    "id": 216,
+    "uzbek": "o'rmon",
+    "english": "forest / wood"
+  },
+  {
+    "id": 217,
+    "uzbek": "sahro",
+    "english": "desert"
+  },
+  {
+    "id": 218,
+    "uzbek": "hayvon",
+    "english": "animal"
+  },
+  {
+    "id": 219,
+    "uzbek": "it",
+    "english": "dog"
+  },
+  {
+    "id": 220,
+    "uzbek": "mushuk",
+    "english": "cat"
+  },
+  {
+    "id": 221,
+    "uzbek": "ot",
+    "english": "horse"
+  },
+  {
+    "id": 222,
+    "uzbek": "sigir",
+    "english": "cow"
+  },
+  {
+    "id": 223,
+    "uzbek": "qo'y",
+    "english": "sheep"
+  },
+  {
+    "id": 224,
+    "uzbek": "qush",
+    "english": "bird"
+  },
+  {
+    "id": 225,
+    "uzbek": "hasharot",
+    "english": "insect"
+  },
+  {
+    "id": 226,
+    "uzbek": "chuvalchang",
+    "english": "worm"
+  },
+  {
+    "id": 227,
+    "uzbek": "xavfli",
+    "english": "dangerous"
+  },
+  {
+    "id": 228,
+    "uzbek": "xavfsiz",
+    "english": "safe"
+  },
+  {
+    "id": 229,
+    "uzbek": "chora",
+    "english": "measure / step"
+  },
+  {
+    "id": 230,
+    "uzbek": "natija",
+    "english": "result / outcome"
+  },
+  {
+    "id": 231,
+    "uzbek": "sabab",
+    "english": "reason / cause"
+  },
+  {
+    "id": 232,
+    "uzbek": "maqsad",
+    "english": "goal / purpose"
+  },
+  {
+    "id": 233,
+    "uzbek": "yo'nalish",
+    "english": "direction / course"
+  },
+  {
+    "id": 234,
+    "uzbek": "markaz",
+    "english": "center"
+  },
+  {
+    "id": 235,
+    "uzbek": "atrof",
+    "english": "surrounding / environment"
+  },
+  {
+    "id": 236,
+    "uzbek": "haykal",
+    "english": "statue"
+  },
+  {
+    "id": 237,
+    "uzbek": "rasm",
+    "english": "picture / drawing"
+  },
+  {
+    "id": 238,
+    "uzbek": "kitobxona",
+    "english": "library"
+  },
+  {
+    "id": 239,
+    "uzbek": "muzey",
+    "english": "museum"
+  },
+  {
+    "id": 240,
+    "uzbek": "park",
+    "english": "park"
+  },
+  {
+    "id": 241,
+    "uzbek": "bog'",
+    "english": "garden / orchard"
+  },
+  {
+    "id": 242,
+    "uzbek": "mehmondo'st",
+    "english": "hospitable"
+  },
+  {
+    "id": 243,
+    "uzbek": "yolg'iz",
+    "english": "alone / lonely"
+  },
+  {
+    "id": 244,
+    "uzbek": "birga",
+    "english": "together"
+  },
+  {
+    "id": 245,
+    "uzbek": "ajralgan",
+    "english": "separated"
+  },
+  {
+    "id": 246,
+    "uzbek": "turmush o'rtoq",
+    "english": "spouse"
+  },
+  {
+    "id": 247,
+    "uzbek": "o'g'il",
+    "english": "son"
+  },
+  {
+    "id": 248,
+    "uzbek": "qiz",
+    "english": "daughter / girl"
+  },
+  {
+    "id": 249,
+    "uzbek": "aka",
+    "english": "older brother"
+  },
+  {
+    "id": 250,
+    "uzbek": "singil",
+    "english": "younger sister"
+  },
+  {
+    "id": 251,
+    "uzbek": "opa",
+    "english": "older sister"
+  },
+  {
+    "id": 252,
+    "uzbek": "uka",
+    "english": "younger brother"
+  },
+  {
+    "id": 253,
+    "uzbek": "ona",
+    "english": "mother"
+  },
+  {
+    "id": 254,
+    "uzbek": "ota",
+    "english": "father"
+  },
+  {
+    "id": 255,
+    "uzbek": "bobok",
+    "english": "grandfather"
+  },
+  {
+    "id": 256,
+    "uzbek": "buvi",
+    "english": "grandmother"
+  },
+  {
+    "id": 257,
+    "uzbek": "tadbirkor",
+    "english": "entrepreneur"
+  },
+  {
+    "id": 258,
+    "uzbek": "sotuvchi",
+    "english": "seller / salesman"
+  },
+  {
+    "id": 259,
+    "uzbek": "xaridor",
+    "english": "buyer / customer"
+  },
+  {
+    "id": 260,
+    "uzbek": "narx",
+    "english": "price"
+  },
+  {
+    "id": 261,
+    "uzbek": "chegirma",
+    "english": "discount"
+  },
+  {
+    "id": 262,
+    "uzbek": "bank",
+    "english": "bank"
+  },
+  {
+    "id": 263,
+    "uzbek": "kredit",
+    "english": "credit / loan"
+  },
+  {
+    "id": 264,
+    "uzbek": "foiz",
+    "english": "interest / percent"
+  },
+  {
+    "id": 265,
+    "uzbek": "hisob",
+    "english": "account / calculation"
+  },
+  {
+    "id": 266,
+    "uzbek": "raqam",
+    "english": "number / digit"
+  },
+  {
+    "id": 267,
+    "uzbek": "ko'paytirish",
+    "english": "to multiply"
+  },
+  {
+    "id": 268,
+    "uzbek": "bo'lish",
+    "english": "to divide / to share"
+  },
+  {
+    "id": 269,
+    "uzbek": "qo'shish",
+    "english": "to add"
+  },
+  {
+    "id": 270,
+    "uzbek": "ayirish",
+    "english": "to subtract"
+  },
+  {
+    "id": 271,
+    "uzbek": "teng",
+    "english": "equal"
+  },
+  {
+    "id": 272,
+    "uzbek": "o'lcham",
+    "english": "size / measurement"
+  },
+  {
+    "id": 273,
+    "uzbek": "uzun",
+    "english": "long"
+  },
+  {
+    "id": 274,
+    "uzbek": "qisqa",
+    "english": "short"
+  },
+  {
+    "id": 275,
+    "uzbek": "baland",
+    "english": "tall / high"
+  },
+  {
+    "id": 276,
+    "uzbek": "past",
+    "english": "low"
+  },
+  {
+    "id": 277,
+    "uzbek": "og'ir",
+    "english": "heavy / difficult"
+  },
+  {
+    "id": 278,
+    "uzbek": "yengil",
+    "english": "light / easy"
+  },
+  {
+    "id": 279,
+    "uzbek": "tor",
+    "english": "narrow"
+  },
+  {
+    "id": 280,
+    "uzbek": "keng",
+    "english": "wide"
+  },
+  {
+    "id": 281,
+    "uzbek": "sirt",
+    "english": "surface"
+  },
+  {
+    "id": 282,
+    "uzbek": "chuqur",
+    "english": "deep"
+  },
+  {
+    "id": 283,
+    "uzbek": "sayoz",
+    "english": "shallow"
+  },
+  {
+    "id": 284,
+    "uzbek": "chegara",
+    "english": "border / limit"
+  },
+  {
+    "id": 285,
+    "uzbek": "mintaqa",
+    "english": "region"
+  },
+  {
+    "id": 286,
+    "uzbek": "turizm",
+    "english": "tourism"
+  },
+  {
+    "id": 287,
+    "uzbek": "mehmonxona",
+    "english": "hotel"
+  },
+  {
+    "id": 288,
+    "uzbek": "aeroport",
+    "english": "airport"
+  },
+  {
+    "id": 289,
+    "uzbek": "pasport",
+    "english": "passport"
+  },
+  {
+    "id": 290,
+    "uzbek": "viza",
+    "english": "visa"
+  },
+  {
+    "id": 291,
+    "uzbek": "tekshirish",
+    "english": "to check / to verify"
+  },
+  {
+    "id": 292,
+    "uzbek": "buyurtma",
+    "english": "order / reservation"
+  },
+  {
+    "id": 293,
+    "uzbek": "tarjima",
+    "english": "translation"
+  },
+  {
+    "id": 294,
+    "uzbek": "tarjimon",
+    "english": "translator"
+  },
+  {
+    "id": 295,
+    "uzbek": "kitobcha",
+    "english": "brochure / pamphlet"
+  },
+  {
+    "id": 296,
+    "uzbek": "qoida",
+    "english": "rule / principle"
+  },
+  {
+    "id": 297,
+    "uzbek": "ko'rsatma",
+    "english": "instruction / guidance"
+  },
+  {
+    "id": 298,
+    "uzbek": "tushuntirish",
+    "english": "to explain"
+  },
+  {
+    "id": 299,
+    "uzbek": "izoh",
+    "english": "explanation / comment"
+  },
+  {
+    "id": 300,
+    "uzbek": "ma'lumot",
+    "english": "information / data"
+  },
+  {
+    "id": 301,
+    "uzbek": "mahsulot",
+    "english": "product"
+  },
+  {
+    "id": 302,
+    "uzbek": "xomashyo",
+    "english": "raw material"
+  },
+  {
+    "id": 303,
+    "uzbek": "ishlab chiqarish",
+    "english": "production / manufacturing"
+  },
+  {
+    "id": 304,
+    "uzbek": "zavod",
+    "english": "factory"
+  },
+  {
+    "id": 305,
+    "uzbek": "ombor",
+    "english": "warehouse"
+  },
+  {
+    "id": 306,
+    "uzbek": "eksport",
+    "english": "export"
+  },
+  {
+    "id": 307,
+    "uzbek": "import",
+    "english": "import"
+  },
+  {
+    "id": 308,
+    "uzbek": "bozor",
+    "english": "market / bazaar"
+  },
+  {
+    "id": 309,
+    "uzbek": "aksiya",
+    "english": "share / stock / promotion"
+  },
+  {
+    "id": 310,
+    "uzbek": "sarmoya",
+    "english": "investment / capital"
+  },
+  {
+    "id": 311,
+    "uzbek": "daromad",
+    "english": "income / profit"
+  },
+  {
+    "id": 312,
+    "uzbek": "xarajat",
+    "english": "expense / cost"
+  },
+  {
+    "id": 313,
+    "uzbek": "soliq",
+    "english": "tax"
+  },
+  {
+    "id": 314,
+    "uzbek": "byudjet",
+    "english": "budget"
+  },
+  {
+    "id": 315,
+    "uzbek": "strategiya",
+    "english": "strategy"
+  },
+  {
+    "id": 316,
+    "uzbek": "reja",
+    "english": "plan / draft"
+  },
+  {
+    "id": 317,
+    "uzbek": "amalga oshirish",
+    "english": "to implement / to execute"
+  },
+  {
+    "id": 318,
+    "uzbek": "muvaffaqiyat",
+    "english": "success"
+  },
+  {
+    "id": 319,
+    "uzbek": "omadsizlik",
+    "english": "failure"
+  },
+  {
+    "id": 320,
+    "uzbek": "shaxsiy",
+    "english": "personal"
+  },
+  {
+    "id": 321,
+    "uzbek": "ommaviy",
+    "english": "public / mass"
+  },
+  {
+    "id": 322,
+    "uzbek": "san'at",
+    "english": "art"
+  },
+  {
+    "id": 323,
+    "uzbek": "madaniyat",
+    "english": "culture"
+  },
+  {
+    "id": 324,
+    "uzbek": "adabiyot",
+    "english": "literature"
+  },
+  {
+    "id": 325,
+    "uzbek": "tarix",
+    "english": "history"
+  },
+  {
+    "id": 326,
+    "uzbek": "fan",
+    "english": "science"
+  },
+  {
+    "id": 327,
+    "uzbek": "texnologiya",
+    "english": "technology"
+  },
+  {
+    "id": 328,
+    "uzbek": "fizika",
+    "english": "physics"
+  },
+  {
+    "id": 329,
+    "uzbek": "kimyo",
+    "english": "chemistry"
+  },
+  {
+    "id": 330,
+    "uzbek": "biologiya",
+    "english": "biology"
+  },
+  {
+    "id": 331,
+    "uzbek": "matematika",
+    "english": "mathematics"
+  },
+  {
+    "id": 332,
+    "uzbek": "geografiya",
+    "english": "geography"
+  },
+  {
+    "id": 333,
+    "uzbek": "siyosat",
+    "english": "politics"
+  },
+  {
+    "id": 334,
+    "uzbek": "hukumat",
+    "english": "government"
+  },
+  {
+    "id": 335,
+    "uzbek": "prezident",
+    "english": "president"
+  },
+  {
+    "id": 336,
+    "uzbek": "vazir",
+    "english": "minister"
+  },
+  {
+    "id": 337,
+    "uzbek": "elchi",
+    "english": "ambassador"
+  },
+  {
+    "id": 338,
+    "uzbek": "saylov",
+    "english": "election"
+  },
+  {
+    "id": 339,
+    "uzbek": "partiya",
+    "english": "party (political/social)"
+  },
+  {
+    "id": 340,
+    "uzbek": "fuqaro",
+    "english": "citizen"
+  },
+  {
+    "id": 341,
+    "uzbek": "huquq",
+    "english": "right / law"
+  },
+  {
+    "id": 342,
+    "uzbek": "majburiyat",
+    "english": "obligation / duty"
+  },
+  {
+    "id": 343,
+    "uzbek": "sud",
+    "english": "court"
+  },
+  {
+    "id": 344,
+    "uzbek": "jinoyat",
+    "english": "crime"
+  },
+  {
+    "id": 345,
+    "uzbek": "jazo",
+    "english": "punishment"
+  },
+  {
+    "id": 346,
+    "uzbek": "politsiya",
+    "english": "police"
+  },
+  {
+    "id": 347,
+    "uzbek": "tergov",
+    "english": "investigation"
+  },
+  {
+    "id": 348,
+    "uzbek": "guvoh",
+    "english": "witness"
+  },
+  {
+    "id": 349,
+    "uzbek": "dalil",
+    "english": "evidence"
+  },
+  {
+    "id": 350,
+    "uzbek": "erkinlik",
+    "english": "freedom / liberty"
+  },
+  {
+    "id": 351,
+    "uzbek": "mustaqillik",
+    "english": "independence"
+  },
+  {
+    "id": 352,
+    "uzbek": "ittifoq",
+    "english": "union / alliance"
+  },
+  {
+    "id": 353,
+    "uzbek": "kelishuv",
+    "english": "agreement / consent"
+  },
+  {
+    "id": 354,
+    "uzbek": "rad etish",
+    "english": "to reject / to deny"
+  },
+  {
+    "id": 355,
+    "uzbek": "tasdiqlash",
+    "english": "to confirm / to approve"
+  },
+  {
+    "id": 356,
+    "uzbek": "kuchli",
+    "english": "strong / powerful"
+  },
+  {
+    "id": 357,
+    "uzbek": "zaif",
+    "english": "weak"
+  },
+  {
+    "id": 358,
+    "uzbek": "donolik",
+    "english": "wisdom"
+  },
+  {
+    "id": 359,
+    "uzbek": "ahmoqlik",
+    "english": "stupidity / foolishness"
+  },
+  {
+    "id": 360,
+    "uzbek": "sadoqat",
+    "english": "loyalty / fidelity"
+  },
+  {
+    "id": 361,
+    "uzbek": "xiyonat",
+    "english": "betrayal / treason"
+  },
+  {
+    "id": 362,
+    "uzbek": "vijdon",
+    "english": "conscience"
+  },
+  {
+    "id": 363,
+    "uzbek": "faxr",
+    "english": "pride"
+  },
+  {
+    "id": 364,
+    "uzbek": "sharm",
+    "english": "shame"
+  },
+  {
+    "id": 365,
+    "uzbek": "qiziqish",
+    "english": "interest / curiosity"
+  },
+  {
+    "id": 366,
+    "uzbek": "zerikish",
+    "english": "boredom"
+  },
+  {
+    "id": 367,
+    "uzbek": "chegaralash",
+    "english": "to limit / to restrict"
+  },
+  {
+    "id": 368,
+    "uzbek": "kengaytirish",
+    "english": "to expand / to broaden"
+  },
+  {
+    "id": 369,
+    "uzbek": "tashqarida",
+    "english": "outside"
+  },
+  {
+    "id": 370,
+    "uzbek": "ichkarida",
+    "english": "inside"
+  },
+  {
+    "id": 371,
+    "uzbek": "tepada",
+    "english": "above / on top"
+  },
+  {
+    "id": 372,
+    "uzbek": "pastda",
+    "english": "below / underneath"
+  },
+  {
+    "id": 373,
+    "uzbek": "oldida",
+    "english": "in front of"
+  },
+  {
+    "id": 374,
+    "uzbek": "orqasida",
+    "english": "behind"
+  },
+  {
+    "id": 375,
+    "uzbek": "chap",
+    "english": "left"
+  },
+  {
+    "id": 376,
+    "uzbek": "o'ng",
+    "english": "right"
+  },
+  {
+    "id": 377,
+    "uzbek": "o'rtada",
+    "english": "in the middle"
+  },
+  {
+    "id": 378,
+    "uzbek": "burchak",
+    "english": "corner"
+  },
+  {
+    "id": 379,
+    "uzbek": "yonida",
+    "english": "next to / beside"
+  },
+  {
+    "id": 380,
+    "uzbek": "uzoq",
+    "english": "far / distant"
+  },
+  {
+    "id": 381,
+    "uzbek": "yaqin",
+    "english": "near / close"
+  },
+  {
+    "id": 382,
+    "uzbek": "hali",
+    "english": "yet / still"
+  },
+  {
+    "id": 383,
+    "uzbek": "allaqachon",
+    "english": "already"
+  },
+  {
+    "id": 384,
+    "uzbek": "har doim",
+    "english": "always"
+  },
+  {
+    "id": 385,
+    "uzbek": "hech qachon",
+    "english": "never"
+  },
+  {
+    "id": 386,
+    "uzbek": "ba'zan",
+    "english": "sometimes"
+  },
+  {
+    "id": 387,
+    "uzbek": "ko'pincha",
+    "english": "often"
+  },
+  {
+    "id": 388,
+    "uzbek": "darhol",
+    "english": "immediately / at once"
+  },
+  {
+    "id": 389,
+    "uzbek": "keyinroq",
+    "english": "later"
+  },
+  {
+    "id": 390,
+    "uzbek": "avval",
+    "english": "before / earlier"
+  },
+  {
+    "id": 391,
+    "uzbek": "shunday",
+    "english": "so / thus"
+  },
+  {
+    "id": 392,
+    "uzbek": "lekin",
+    "english": "but"
+  },
+  {
+    "id": 393,
+    "uzbek": "yoki",
+    "english": "or"
+  },
+  {
+    "id": 394,
+    "uzbek": "va",
+    "english": "and"
+  },
+  {
+    "id": 395,
+    "uzbek": "chunki",
+    "english": "because"
+  },
+  {
+    "id": 396,
+    "uzbek": "agar",
+    "english": "if"
+  },
+  {
+    "id": 397,
+    "uzbek": "garchi",
+    "english": "although / even though"
+  },
+  {
+    "id": 398,
+    "uzbek": "doimo",
+    "english": "constantly / always"
+  },
+  {
+    "id": 399,
+    "uzbek": "va nihoyat",
+    "english": "finally / at last"
+  },
+  {
+    "id": 400,
+    "uzbek": "umuman",
+    "english": "generally / totally"
+  },
+  {
+    "id": 401,
+    "uzbek": "afsuski",
+    "english": "unfortunately"
+  },
+  {
+    "id": 402,
+    "uzbek": "baxtli",
+    "english": "lucky / fortunate"
+  },
+  {
+    "id": 403,
+    "uzbek": "g'alati",
+    "english": "strange / odd"
+  },
+  {
+    "id": 404,
+    "uzbek": "oddiy",
+    "english": "simple / ordinary"
+  },
+  {
+    "id": 405,
+    "uzbek": "murakkab",
+    "english": "complex / difficult"
+  },
+  {
+    "id": 406,
+    "uzbek": "toza",
+    "english": "clean"
+  },
+  {
+    "id": 407,
+    "uzbek": "iflos",
+    "english": "dirty"
+  },
+  {
+    "id": 408,
+    "uzbek": "bo'sh",
+    "english": "empty / free (time)"
+  },
+  {
+    "id": 409,
+    "uzbek": "to'la",
+    "english": "full"
+  },
+  {
+    "id": 410,
+    "uzbek": "quruq",
+    "english": "dry"
+  },
+  {
+    "id": 411,
+    "uzbek": "ho'l",
+    "english": "wet"
+  },
+  {
+    "id": 412,
+    "uzbek": "shirin",
+    "english": "sweet"
+  },
+  {
+    "id": 413,
+    "uzbek": "achchiq",
+    "english": "bitter / spicy"
+  },
+  {
+    "id": 414,
+    "uzbek": "tuzli",
+    "english": "salty"
+  },
+  {
+    "id": 415,
+    "uzbek": "nordon",
+    "english": "sour"
+  },
+  {
+    "id": 416,
+    "uzbek": "yaxshilamoq",
+    "english": "to improve"
+  },
+  {
+    "id": 417,
+    "uzbek": "yomonlashtirmoq",
+    "english": "to worsen"
+  },
+  {
+    "id": 418,
+    "uzbek": "oshirmoq",
+    "english": "to increase"
+  },
+  {
+    "id": 419,
+    "uzbek": "kamaytirmoq",
+    "english": "to decrease"
+  },
+  {
+    "id": 420,
+    "uzbek": "ko'rsatmoq",
+    "english": "to show / to display"
+  },
+  {
+    "id": 421,
+    "uzbek": "yashirmoq",
+    "english": "to hide"
+  },
+  {
+    "id": 422,
+    "uzbek": "eshikni ochmoq",
+    "english": "to open the door"
+  },
+  {
+    "id": 423,
+    "uzbek": "eshikni yopmoq",
+    "english": "to close the door"
+  },
+  {
+    "id": 424,
+    "uzbek": "so'ramoq",
+    "english": "to ask / to request"
+  },
+  {
+    "id": 425,
+    "uzbek": "buyurmoq",
+    "english": "to order / to command"
+  },
+  {
+    "id": 426,
+    "uzbek": "ruxsat",
+    "english": "permission"
+  },
+  {
+    "id": 427,
+    "uzbek": "taqiq",
+    "english": "prohibition"
+  },
+  {
+    "id": 428,
+    "uzbek": "xavf",
+    "english": "danger / risk"
+  },
+  {
+    "id": 429,
+    "uzbek": "imtihon",
+    "english": "exam / test"
+  },
+  {
+    "id": 430,
+    "uzbek": "diplom",
+    "english": "diploma / degree"
+  },
+  {
+    "id": 431,
+    "uzbek": "kurs",
+    "english": "course / year"
+  },
+  {
+    "id": 432,
+    "uzbek": "dars",
+    "english": "lesson / class"
+  },
+  {
+    "id": 433,
+    "uzbek": "maktabgacha",
+    "english": "pre-school"
+  },
+  {
+    "id": 434,
+    "uzbek": "boshlang'ich",
+    "english": "primary / initial"
+  },
+  {
+    "id": 435,
+    "uzbek": "o'rta",
+    "english": "secondary / middle"
+  },
+  {
+    "id": 436,
+    "uzbek": "oliy",
+    "english": "higher (education) / supreme"
+  },
+  {
+    "id": 437,
+    "uzbek": "kasb",
+    "english": "profession / occupation"
+  },
+  {
+    "id": 438,
+    "uzbek": "shartnoma",
+    "english": "contract / agreement"
+  },
+  {
+    "id": 439,
+    "uzbek": "imzo",
+    "english": "signature"
+  },
+  {
+    "id": 440,
+    "uzbek": "yig'ish",
+    "english": "to gather / to collect"
+  },
+  {
+    "id": 441,
+    "uzbek": "tarqatish",
+    "english": "to distribute / to scatter"
+  },
+  {
+    "id": 442,
+    "uzbek": "guruh",
+    "english": "group / team"
+  },
+  {
+    "id": 443,
+    "uzbek": "a'zo",
+    "english": "member"
+  },
+  {
+    "id": 444,
+    "uzbek": "jamoa",
+    "english": "community / collective"
+  },
+  {
+    "id": 445,
+    "uzbek": "o'zgarish",
+    "english": "change / alteration"
+  },
+  {
+    "id": 446,
+    "uzbek": "tezlik",
+    "english": "speed / velocity"
+  },
+  {
+    "id": 447,
+    "uzbek": "masofa",
+    "english": "distance"
+  },
+  {
+    "id": 448,
+    "uzbek": "energiya",
+    "english": "energy"
+  },
+  {
+    "id": 449,
+    "uzbek": "kuch",
+    "english": "strength / force"
+  },
+  {
+    "id": 450,
+    "uzbek": "hajm",
+    "english": "volume / capacity"
+  },
+  {
+    "id": 451,
+    "uzbek": "ko'rinish",
+    "english": "appearance / view"
+  },
+  {
+    "id": 452,
+    "uzbek": "his qilish",
+    "english": "to feel"
+  },
+  {
+    "id": 453,
+    "uzbek": "ta'm",
+    "english": "taste / flavor"
+  },
+  {
+    "id": 454,
+    "uzbek": "hid",
+    "english": "smell / odor"
+  },
+  {
+    "id": 455,
+    "uzbek": "ovozi",
+    "english": "voice / sound"
+  },
+  {
+    "id": 456,
+    "uzbek": "jim",
+    "english": "silent / quiet"
+  },
+  {
+    "id": 457,
+    "uzbek": "shovqin",
+    "english": "noise"
+  },
+  {
+    "id": 458,
+    "uzbek": "yorug'",
+    "english": "bright / light"
+  },
+  {
+    "id": 459,
+    "uzbek": "qorong'i",
+    "english": "dark"
+  },
+  {
+    "id": 460,
+    "uzbek": "o'tmoq",
+    "english": "to pass / to cross"
+  },
+  {
+    "id": 461,
+    "uzbek": "qolmoq",
+    "english": "to stay / to remain"
+  },
+  {
+    "id": 462,
+    "uzbek": "ketmoq",
+    "english": "to leave / to go away"
+  },
+  {
+    "id": 463,
+    "uzbek": "kirmoq",
+    "english": "to enter"
+  },
+  {
+    "id": 464,
+    "uzbek": "chiqmoq",
+    "english": "to exit"
+  },
+  {
+    "id": 465,
+    "uzbek": "qaytib kelmoq",
+    "english": "to return / to come back"
+  },
+  {
+    "id": 466,
+    "uzbek": "ushlab turmoq",
+    "english": "to hold / to keep"
+  },
+  {
+    "id": 467,
+    "uzbek": "qo'yib yubormoq",
+    "english": "to let go / to release"
+  },
+  {
+    "id": 468,
+    "uzbek": "aylanmoq",
+    "english": "to turn / to rotate"
+  },
+  {
+    "id": 469,
+    "uzbek": "to'xtamoq",
+    "english": "to stop"
+  },
+  {
+    "id": 470,
+    "uzbek": "davom etmoq",
+    "english": "to continue"
+  },
+  {
+    "id": 471,
+    "uzbek": "ko'chirish",
+    "english": "to move / to transfer"
+  },
+  {
+    "id": 472,
+    "uzbek": "tashlamoq",
+    "english": "to throw / to drop"
+  },
+  {
+    "id": 473,
+    "uzbek": "ko'tarmoq",
+    "english": "to lift / to raise"
+  },
+  {
+    "id": 474,
+    "uzbek": "tushirmoq",
+    "english": "to lower / to drop"
+  },
+  {
+    "id": 475,
+    "uzbek": "yuvish",
+    "english": "to wash"
+  },
+  {
+    "id": 476,
+    "uzbek": "tozalash",
+    "english": "to clean"
+  },
+  {
+    "id": 477,
+    "uzbek": "pishirish",
+    "english": "to cook"
+  },
+  {
+    "id": 478,
+    "uzbek": "kesish",
+    "english": "to cut"
+  },
+  {
+    "id": 479,
+    "uzbek": "ichish",
+    "english": "to drink"
+  },
+  {
+    "id": 480,
+    "uzbek": "yemoq",
+    "english": "to eat"
+  },
+  {
+    "id": 481,
+    "uzbek": "nafas olmoq",
+    "english": "to breathe"
+  },
+  {
+    "id": 482,
+    "uzbek": "o'lchamoq",
+    "english": "to measure"
+  },
+  {
+    "id": 483,
+    "uzbek": "solishtirmoq",
+    "english": "to compare"
+  },
+  {
+    "id": 484,
+    "uzbek": "tanqid",
+    "english": "criticism"
+  },
+  {
+    "id": 485,
+    "uzbek": "maqtov",
+    "english": "praise / compliment"
+  },
+  {
+    "id": 486,
+    "uzbek": "tashvish",
+    "english": "worry / concern"
+  },
+  {
+    "id": 487,
+    "uzbek": "xotirjamlik",
+    "english": "calmness / tranquility"
+  },
+  {
+    "id": 488,
+    "uzbek": "sabir",
+    "english": "patience"
+  },
+  {
+    "id": 489,
+    "uzbek": "shoshqaloqlik",
+    "english": "haste / hurry"
+  },
+  {
+    "id": 490,
+    "uzbek": "baxt",
+    "english": "happiness"
+  },
+  {
+    "id": 491,
+    "uzbek": "g'am",
+    "english": "sorrow / grief"
+  },
+  {
+    "id": 492,
+    "uzbek": "umid",
+    "english": "hope"
+  },
+  {
+    "id": 493,
+    "uzbek": "umidsizlik",
+    "english": "despair / hopelessness"
+  },
+  {
+    "id": 494,
+    "uzbek": "ishonch",
+    "english": "trust / confidence"
+  },
+  {
+    "id": 495,
+    "uzbek": "shubha",
+    "english": "doubt / suspicion"
+  },
+  {
+    "id": 496,
+    "uzbek": "maqsadli",
+    "english": "purposeful / targeted"
+  },
+  {
+    "id": 497,
+    "uzbek": "befoyda",
+    "english": "useless / pointless"
+  },
+  {
+    "id": 498,
+    "uzbek": "foydali",
+    "english": "useful / beneficial"
+  },
+  {
+    "id": 499,
+    "uzbek": "shahar markazi",
+    "english": "downtown / city center"
+  },
+  {
+    "id": 500,
+    "uzbek": "tuman",
+    "english": "district / region"
+  },
+  {
+    "id": 501,
+    "uzbek": "aholi",
+    "english": "population"
+  },
+  {
+    "id": 502,
+    "uzbek": "millat",
+    "english": "nation / ethnicity"
+  },
+  {
+    "id": 503,
+    "uzbek": "din",
+    "english": "religion / faith"
+  },
+  {
+    "id": 504,
+    "uzbek": "e'tiqod",
+    "english": "belief / conviction"
+  },
+  {
+    "id": 505,
+    "uzbek": "marosim",
+    "english": "ceremony / ritual"
+  },
+  {
+    "id": 506,
+    "uzbek": "to'y",
+    "english": "wedding"
+  },
+  {
+    "id": 507,
+    "uzbek": "do'kon",
+    "english": "shop / store"
+  },
+  {
+    "id": 508,
+    "uzbek": "restoran",
+    "english": "restaurant"
+  },
+  {
+    "id": 509,
+    "uzbek": "kafe",
+    "english": "cafe"
+  },
+  {
+    "id": 510,
+    "uzbek": "kasalxona",
+    "english": "hospital"
+  },
+  {
+    "id": 511,
+    "uzbek": "apteka",
+    "english": "pharmacy"
+  },
+  {
+    "id": 512,
+    "uzbek": "davolash",
+    "english": "treatment / cure"
+  },
+  {
+    "id": 513,
+    "uzbek": "dori",
+    "english": "medicine / drug"
+  },
+  {
+    "id": 514,
+    "uzbek": "sog'liq",
+    "english": "health"
+  },
+  {
+    "id": 515,
+    "uzbek": "kasallik",
+    "english": "illness / disease"
+  },
+  {
+    "id": 516,
+    "uzbek": "tez yordam",
+    "english": "ambulance / first aid"
+  },
+  {
+    "id": 517,
+    "uzbek": "yurak",
+    "english": "heart"
+  },
+  {
+    "id": 518,
+    "uzbek": "miya",
+    "english": "brain"
+  },
+  {
+    "id": 519,
+    "uzbek": "qon",
+    "english": "blood"
+  },
+  {
+    "id": 520,
+    "uzbek": "o'pka",
+    "english": "lung"
+  },
+  {
+    "id": 521,
+    "uzbek": "teri",
+    "english": "skin"
+  },
+  {
+    "id": 522,
+    "uzbek": "suyak",
+    "english": "bone"
+  },
+  {
+    "id": 523,
+    "uzbek": "muskul",
+    "english": "muscle"
+  },
+  {
+    "id": 524,
+    "uzbek": "jarohat",
+    "english": "injury / wound"
+  },
+  {
+    "id": 525,
+    "uzbek": "operatsiya",
+    "english": "operation / surgery"
+  },
+  {
+    "id": 526,
+    "uzbek": "keksalar",
+    "english": "elders / aged people"
+  },
+  {
+    "id": 527,
+    "uzbek": "yoshlar",
+    "english": "youth / young people"
+  },
+  {
+    "id": 528,
+    "uzbek": "bolalar",
+    "english": "children"
+  },
+  {
+    "id": 529,
+    "uzbek": "maktab o'quvchisi",
+    "english": "school student / pupil"
+  },
+  {
+    "id": 530,
+    "uzbek": "talaba",
+    "english": "university student"
+  },
+  {
+    "id": 531,
+    "uzbek": "kursdosh",
+    "english": "classmate / course mate"
+  },
+  {
+    "id": 532,
+    "uzbek": "ustoz",
+    "english": "master / revered teacher"
+  },
+  {
+    "id": 533,
+    "uzbek": "shogird",
+    "english": "apprentice / pupil"
+  },
+  {
+    "id": 534,
+    "uzbek": "hamkor",
+    "english": "partner / collaborator"
+  },
+  {
+    "id": 535,
+    "uzbek": "raqib",
+    "english": "opponent / rival"
+  },
+  {
+    "id": 536,
+    "uzbek": "birlik",
+    "english": "unity / single"
+  },
+  {
+    "id": 537,
+    "uzbek": "ko'plik",
+    "english": "plurality"
+  },
+  {
+    "id": 538,
+    "uzbek": "kelajak",
+    "english": "future"
+  },
+  {
+    "id": 539,
+    "uzbek": "o'tmish",
+    "english": "past"
+  },
+  {
+    "id": 540,
+    "uzbek": "hozir",
+    "english": "present / now"
+  },
+  {
+    "id": 541,
+    "uzbek": "ertaga",
+    "english": "tomorrow"
+  },
+  {
+    "id": 542,
+    "uzbek": "kecha",
+    "english": "yesterday"
+  },
+  {
+    "id": 543,
+    "uzbek": "bugun",
+    "english": "today"
+  },
+  {
+    "id": 544,
+    "uzbek": "kelasi hafta",
+    "english": "next week"
+  },
+  {
+    "id": 545,
+    "uzbek": "o'tgan oy",
+    "english": "last month"
+  },
+  {
+    "id": 546,
+    "uzbek": "har yili",
+    "english": "annually / every year"
+  },
+  {
+    "id": 547,
+    "uzbek": "dam olish kuni",
+    "english": "weekend / day off"
+  },
+  {
+    "id": 548,
+    "uzbek": "bayram",
+    "english": "holiday / festival"
+  },
+  {
+    "id": 549,
+    "uzbek": "dushanba",
+    "english": "Monday"
+  },
+  {
+    "id": 550,
+    "uzbek": "seshanba",
+    "english": "Tuesday"
+  },
+  {
+    "id": 551,
+    "uzbek": "chorshanba",
+    "english": "Wednesday"
+  },
+  {
+    "id": 552,
+    "uzbek": "payshanba",
+    "english": "Thursday"
+  },
+  {
+    "id": 553,
+    "uzbek": "juma",
+    "english": "Friday"
+  },
+  {
+    "id": 554,
+    "uzbek": "shanba",
+    "english": "Saturday"
+  },
+  {
+    "id": 555,
+    "uzbek": "yakshanba",
+    "english": "Sunday"
+  },
+  {
+    "id": 556,
+    "uzbek": "yanvar",
+    "english": "January"
+  },
+  {
+    "id": 557,
+    "uzbek": "fevral",
+    "english": "February"
+  },
+  {
+    "id": 558,
+    "uzbek": "mart",
+    "english": "March"
+  },
+  {
+    "id": 559,
+    "uzbek": "aprel",
+    "english": "April"
+  },
+  {
+    "id": 560,
+    "uzbek": "may",
+    "english": "May"
+  },
+  {
+    "id": 561,
+    "uzbek": "iyun",
+    "english": "June"
+  },
+  {
+    "id": 562,
+    "uzbek": "iyul",
+    "english": "July"
+  },
+  {
+    "id": 563,
+    "uzbek": "avgust",
+    "english": "August"
+  },
+  {
+    "id": 564,
+    "uzbek": "sentyabr",
+    "english": "September"
+  },
+  {
+    "id": 565,
+    "uzbek": "oktyabr",
+    "english": "October"
+  },
+  {
+    "id": 566,
+    "uzbek": "noyabr",
+    "english": "November"
+  },
+  {
+    "id": 567,
+    "uzbek": "dekabr",
+    "english": "December"
+  },
+  {
+    "id": 568,
+    "uzbek": "vaqtinchalik",
+    "english": "temporary"
+  },
+  {
+    "id": 569,
+    "uzbek": "doimiy",
+    "english": "permanent"
+  },
+  {
+    "id": 570,
+    "uzbek": "asosiy",
+    "english": "main / primary / basic"
+  },
+  {
+    "id": 571,
+    "uzbek": "qo'shimcha",
+    "english": "additional / extra"
+  },
+  {
+    "id": 572,
+    "uzbek": "kerakli",
+    "english": "necessary / needed"
+  },
+  {
+    "id": 573,
+    "uzbek": "keraksiz",
+    "english": "unnecessary / useless"
+  },
+  {
+    "id": 574,
+    "uzbek": "muhim",
+    "english": "important"
+  },
+  {
+    "id": 575,
+    "uzbek": "ahamiyatsiz",
+    "english": "unimportant"
+  },
+  {
+    "id": 576,
+    "uzbek": "qiziqarli",
+    "english": "interesting"
+  },
+  {
+    "id": 577,
+    "uzbek": "zerikarli",
+    "english": "boring"
+  },
+  {
+    "id": 578,
+    "uzbek": "chunki",
+    "english": "because"
+  },
+  {
+    "id": 579,
+    "uzbek": "shu sababli",
+    "english": "therefore / for this reason"
+  },
+  {
+    "id": 580,
+    "uzbek": "shuningdek",
+    "english": "also / as well as"
+  },
+  {
+    "id": 581,
+    "uzbek": "aks holda",
+    "english": "otherwise"
+  },
+  {
+    "id": 582,
+    "uzbek": "xuddi shunday",
+    "english": "exactly / just like that"
+  },
+  {
+    "id": 583,
+    "uzbek": "deyarli",
+    "english": "almost / nearly"
+  },
+  {
+    "id": 584,
+    "uzbek": "faqat",
+    "english": "only / just"
+  },
+  {
+    "id": 585,
+    "uzbek": "ham",
+    "english": "too / also"
+  },
+  {
+    "id": 586,
+    "uzbek": "hatto",
+    "english": "even"
+  },
+  {
+    "id": 587,
+    "uzbek": "hech qanday",
+    "english": "no (adj.) / none"
+  },
+  {
+    "id": 588,
+    "uzbek": "qandaydir",
+    "english": "some / certain"
+  },
+  {
+    "id": 589,
+    "uzbek": "birdaniga",
+    "english": "suddenly / at once"
+  },
+  {
+    "id": 590,
+    "uzbek": "asta-sekin",
+    "english": "slowly / gradually"
+  },
+  {
+    "id": 591,
+    "uzbek": "to'satdan",
+    "english": "suddenly"
+  },
+  {
+    "id": 592,
+    "uzbek": "ehtiyot bo'lish",
+    "english": "to be careful / caution"
+  },
+  {
+    "id": 593,
+    "uzbek": "qo'rqmasdan",
+    "english": "fearlessly"
+  },
+  {
+    "id": 594,
+    "uzbek": "jasur",
+    "english": "brave / courageous"
+  },
+  {
+    "id": 595,
+    "uzbek": "qo'rqoq",
+    "english": "cowardly"
+  },
+  {
+    "id": 596,
+    "uzbek": "muloyim",
+    "english": "polite / gentle"
+  },
+  {
+    "id": 597,
+    "uzbek": "qo'pol",
+    "english": "rude / rough"
+  },
+  {
+    "id": 598,
+    "uzbek": "jiddiy",
+    "english": "serious"
+  },
+  {
+    "id": 599,
+    "uzbek": "hazil",
+    "english": "joke / humor"
+  },
+  {
+    "id": 600,
+    "uzbek": "kulgi",
+    "english": "laughter"
+  },
+  {
+    "id": 601,
+    "uzbek": "g'azab",
+    "english": "fury / wrath"
+  },
+  {
+    "id": 602,
+    "uzbek": "taslim bo'lish",
+    "english": "to surrender / to give up"
+  },
+  {
+    "id": 603,
+    "uzbek": "kurash",
+    "english": "fight / struggle"
+  },
+  {
+    "id": 604,
+    "uzbek": "musobaqa",
+    "english": "competition"
+  },
+  {
+    "id": 605,
+    "uzbek": "chempion",
+    "english": "champion"
+  },
+  {
+    "id": 606,
+    "uzbek": "mukofot",
+    "english": "prize / award"
+  },
+  {
+    "id": 607,
+    "uzbek": "g'olib",
+    "english": "winner"
+  },
+  {
+    "id": 608,
+    "uzbek": "mag'lub",
+    "english": "loser"
+  },
+  {
+    "id": 609,
+    "uzbek": "tashabbus",
+    "english": "initiative"
+  },
+  {
+    "id": 610,
+    "uzbek": "loyiha",
+    "english": "project"
+  },
+  {
+    "id": 611,
+    "uzbek": "tadqiqot",
+    "english": "research"
+  },
+  {
+    "id": 612,
+    "uzbek": "tajriba",
+    "english": "experience / experiment"
+  },
+  {
+    "id": 613,
+    "uzbek": "rivojlanish",
+    "english": "development / progress"
+  },
+  {
+    "id": 614,
+    "uzbek": "o'sish",
+    "english": "growth"
+  },
+  {
+    "id": 615,
+    "uzbek": "pasayish",
+    "english": "decline / decrease"
+  },
+  {
+    "id": 616,
+    "uzbek": "muvozanat",
+    "english": "balance"
+  },
+  {
+    "id": 617,
+    "uzbek": "tortishish",
+    "english": "attraction / gravity"
+  },
+  {
+    "id": 618,
+    "uzbek": "bosim",
+    "english": "pressure"
+  },
+  {
+    "id": 619,
+    "uzbek": "harorat",
+    "english": "temperature"
+  },
+  {
+    "id": 620,
+    "uzbek": "og'irlik",
+    "english": "weight"
+  },
+  {
+    "id": 621,
+    "uzbek": "nur",
+    "english": "light / beam"
+  },
+  {
+    "id": 622,
+    "uzbek": "soy",
+    "english": "shadow"
+  },
+  {
+    "id": 623,
+    "uzbek": "shisha",
+    "english": "glass"
+  },
+  {
+    "id": 624,
+    "uzbek": "metall",
+    "english": "metal"
+  },
+  {
+    "id": 625,
+    "uzbek": "yog'och",
+    "english": "wood"
+  },
+  {
+    "id": 626,
+    "uzbek": "tosh",
+    "english": "stone / rock"
+  },
+  {
+    "id": 627,
+    "uzbek": "gilam",
+    "english": "carpet / rug"
+  },
+  {
+    "id": 628,
+    "uzbek": "devor",
+    "english": "wall"
+  },
+  {
+    "id": 629,
+    "uzbek": "shift",
+    "english": "ceiling"
+  },
+  {
+    "id": 630,
+    "uzbek": "pol",
+    "english": "floor"
+  },
+  {
+    "id": 631,
+    "uzbek": "narvon",
+    "english": "stairs / ladder"
+  },
+  {
+    "id": 632,
+    "uzbek": "zinapoya",
+    "english": "staircase"
+  },
+  {
+    "id": 633,
+    "uzbek": "lift",
+    "english": "elevator / lift"
+  },
+  {
+    "id": 634,
+    "uzbek": "hovli",
+    "english": "yard / courtyard"
+  },
+  {
+    "id": 635,
+    "uzbek": "tom",
+    "english": "roof"
+  },
+  {
+    "id": 636,
+    "uzbek": "qurilish",
+    "english": "construction / building"
+  },
+  {
+    "id": 637,
+    "uzbek": "ta'mirlash",
+    "english": "repair / renovation"
+  },
+  {
+    "id": 638,
+    "uzbek": "dizayn",
+    "english": "design"
+  },
+  {
+    "id": 639,
+    "uzbek": "mebel",
+    "english": "furniture"
+  },
+  {
+    "id": 640,
+    "uzbek": "jihoz",
+    "english": "equipment / appliance"
+  },
+  {
+    "id": 641,
+    "uzbek": "elektrika",
+    "english": "electricity"
+  },
+  {
+    "id": 642,
+    "uzbek": "quvur",
+    "english": "pipe"
+  },
+  {
+    "id": 643,
+    "uzbek": "kanalizatsiya",
+    "english": "sewerage"
+  },
+  {
+    "id": 644,
+    "uzbek": "gaz",
+    "english": "gas"
+  },
+  {
+    "id": 645,
+    "uzbek": "isitish",
+    "english": "heating"
+  },
+  {
+    "id": 646,
+    "uzbek": "shamollatish",
+    "english": "ventilation"
+  },
+  {
+    "id": 647,
+    "uzbek": "o'g'ri",
+    "english": "thief"
+  },
+  {
+    "id": 648,
+    "uzbek": "qaroqchi",
+    "english": "robber / bandit"
+  },
+  {
+    "id": 649,
+    "uzbek": "qo'riqchi",
+    "english": "guard / security"
+  },
+  {
+    "id": 650,
+    "uzbek": "himoya",
+    "english": "protection / defense"
+  },
+  {
+    "id": 651,
+    "uzbek": "hujum",
+    "english": "attack / assault"
+  },
+  {
+    "id": 652,
+    "uzbek": "mudofaa",
+    "english": "defense"
+  },
+  {
+    "id": 653,
+    "uzbek": "chekish",
+    "english": "smoking / to smoke"
+  },
+  {
+    "id": 654,
+    "uzbek": "ichkilik",
+    "english": "alcohol / drink"
+  },
+  {
+    "id": 655,
+    "uzbek": "sog'lom",
+    "english": "healthy"
+  },
+  {
+    "id": 656,
+    "uzbek": "noxush",
+    "english": "unpleasant / bad"
+  },
+  {
+    "id": 657,
+    "uzbek": "yoqimli",
+    "english": "pleasant / enjoyable"
+  },
+  {
+    "id": 658,
+    "uzbek": "haqiqiy",
+    "english": "real / genuine"
+  },
+  {
+    "id": 659,
+    "uzbek": "soxta",
+    "english": "fake / false"
+  },
+  {
+    "id": 660,
+    "uzbek": "rost",
+    "english": "truth / true"
+  },
+  {
+    "id": 661,
+    "uzbek": "yolg'on",
+    "english": "lie / false"
+  },
+  {
+    "id": 662,
+    "uzbek": "ajoyib",
+    "english": "wonderful / amazing"
+  },
+  {
+    "id": 663,
+    "uzbek": "dahshatli",
+    "english": "terrible / frightening"
+  },
+  {
+    "id": 664,
+    "uzbek": "shubhali",
+    "english": "doubtful / suspicious"
+  },
+  {
+    "id": 665,
+    "uzbek": "ishonarli",
+    "english": "reliable / convincing"
+  },
+  {
+    "id": 666,
+    "uzbek": "ko'p",
+    "english": "many / much / a lot"
+  },
+  {
+    "id": 667,
+    "uzbek": "kam",
+    "english": "little / few"
+  },
+  {
+    "id": 668,
+    "uzbek": "bir nechta",
+    "english": "several / a few"
+  },
+  {
+    "id": 669,
+    "uzbek": "juda",
+    "english": "very / too"
+  },
+  {
+    "id": 670,
+    "uzbek": "deyarli",
+    "english": "nearly / almost"
+  },
+  {
+    "id": 671,
+    "uzbek": "asosan",
+    "english": "mainly / primarily"
+  },
+  {
+    "id": 672,
+    "uzbek": "ayniqsa",
+    "english": "especially"
+  },
+  {
+    "id": 673,
+    "uzbek": "umumiy",
+    "english": "general / common"
+  },
+  {
+    "id": 674,
+    "uzbek": "maxsus",
+    "english": "special / specific"
+  },
+  {
+    "id": 675,
+    "uzbek": "sodda",
+    "english": "naive / simple"
+  },
+  {
+    "id": 676,
+    "uzbek": "aqlli",
+    "english": "smart / intelligent"
+  },
+  {
+    "id": 677,
+    "uzbek": "zo'r",
+    "english": "great / excellent"
+  },
+  {
+    "id": 678,
+    "uzbek": "odatiy",
+    "english": "usual / customary"
+  },
+  {
+    "id": 679,
+    "uzbek": "g'ayrioddiy",
+    "english": "unusual / extraordinary"
+  },
+  {
+    "id": 680,
+    "uzbek": "muqaddas",
+    "english": "sacred / holy"
+  },
+  {
+    "id": 681,
+    "uzbek": "zamonaviy",
+    "english": "modern"
+  },
+  {
+    "id": 682,
+    "uzbek": "klassik",
+    "english": "classic"
+  },
+  {
+    "id": 683,
+    "uzbek": "an'anaviy",
+    "english": "traditional"
+  },
+  {
+    "id": 684,
+    "uzbek": "yaratmoq",
+    "english": "to create"
+  },
+  {
+    "id": 685,
+    "uzbek": "yo'q qilmoq",
+    "english": "to destroy"
+  },
+  {
+    "id": 686,
+    "uzbek": "bajarmoq",
+    "english": "to perform / to execute"
+  },
+  {
+    "id": 687,
+    "uzbek": "qabul qilmoq",
+    "english": "to accept / to receive"
+  },
+  {
+    "id": 688,
+    "uzbek": "rad etmoq",
+    "english": "to refuse / to reject"
+  },
+  {
+    "id": 689,
+    "uzbek": "tekshirmoq",
+    "english": "to examine / to check"
+  },
+  {
+    "id": 690,
+    "uzbek": "tasvirlamoq",
+    "english": "to describe / to depict"
+  },
+  {
+    "id": 691,
+    "uzbek": "tanimoq",
+    "english": "to recognize / to know"
+  },
+  {
+    "id": 692,
+    "uzbek": "unutmoq",
+    "english": "to forget"
+  },
+  {
+    "id": 693,
+    "uzbek": "eslamoq",
+    "english": "to remember"
+  },
+  {
+    "id": 694,
+    "uzbek": "o'rganmoq",
+    "english": "to learn"
+  },
+  {
+    "id": 695,
+    "uzbek": "o'rgatmoq",
+    "english": "to teach"
+  },
+  {
+    "id": 696,
+    "uzbek": "tushunmoq",
+    "english": "to understand"
+  },
+  {
+    "id": 697,
+    "uzbek": "adashmoq",
+    "english": "to be mistaken / to stray"
+  },
+  {
+    "id": 698,
+    "uzbek": "kechirmoq",
+    "english": "to forgive / to excuse"
+  },
+  {
+    "id": 699,
+    "uzbek": "minnatdor bo'lmoq",
+    "english": "to be grateful"
+  },
+  {
+    "id": 700,
+    "uzbek": "afsuslanmoq",
+    "english": "to regret"
+  },
+  {
+    "id": 701,
+    "uzbek": "xafa",
+    "english": "upset / sad"
+  },
+  {
+    "id": 702,
+    "uzbek": "g'amxo'r",
+    "english": "caring / thoughtful"
+  },
+  {
+    "id": 703,
+    "uzbek": "mehribon",
+    "english": "kind / affectionate"
+  },
+  {
+    "id": 704,
+    "uzbek": "qo'rqinchli",
+    "english": "scary / dreadful"
+  },
+  {
+    "id": 705,
+    "uzbek": "umidvor",
+    "english": "hopeful"
+  },
+  {
+    "id": 706,
+    "uzbek": "aqldan ozgan",
+    "english": "crazy / insane"
+  },
+  {
+    "id": 707,
+    "uzbek": "shubhali",
+    "english": "suspicious"
+  },
+  {
+    "id": 708,
+    "uzbek": "samimiy",
+    "english": "sincere / honest"
+  },
+  {
+    "id": 709,
+    "uzbek": "yolg'onchi",
+    "english": "liar"
+  },
+  {
+    "id": 710,
+    "uzbek": "halol",
+    "english": "honest / fair"
+  },
+  {
+    "id": 711,
+    "uzbek": "adolatsiz",
+    "english": "unfair / unjust"
+  },
+  {
+    "id": 712,
+    "uzbek": "tashqi",
+    "english": "external / outer"
+  },
+  {
+    "id": 713,
+    "uzbek": "ichki",
+    "english": "internal / inner"
+  },
+  {
+    "id": 714,
+    "uzbek": "boshlang'ich",
+    "english": "initial / beginning"
+  },
+  {
+    "id": 715,
+    "uzbek": "yakuniy",
+    "english": "final / conclusive"
+  },
+  {
+    "id": 716,
+    "uzbek": "uzluksiz",
+    "english": "continuous"
+  },
+  {
+    "id": 717,
+    "uzbek": "vaqti-vaqti bilan",
+    "english": "occasionally / from time to time"
+  },
+  {
+    "id": 718,
+    "uzbek": "yaratuvchi",
+    "english": "creator"
+  },
+  {
+    "id": 719,
+    "uzbek": "iste'molchi",
+    "english": "consumer"
+  },
+  {
+    "id": 720,
+    "uzbek": "ishlab chiqaruvchi",
+    "english": "manufacturer / producer"
+  },
+  {
+    "id": 721,
+    "uzbek": "korxona",
+    "english": "enterprise / company"
+  },
+  {
+    "id": 722,
+    "uzbek": "xodim",
+    "english": "employee / staff"
+  },
+  {
+    "id": 723,
+    "uzbek": "menejer",
+    "english": "manager"
+  },
+  {
+    "id": 724,
+    "uzbek": "kotib",
+    "english": "secretary"
+  },
+  {
+    "id": 725,
+    "uzbek": "majlis",
+    "english": "session / council"
+  },
+  {
+    "id": 726,
+    "uzbek": "hisobot",
+    "english": "report"
+  },
+  {
+    "id": 727,
+    "uzbek": "tahlil",
+    "english": "analysis"
+  },
+  {
+    "id": 728,
+    "uzbek": "xulosa",
+    "english": "conclusion"
+  },
+  {
+    "id": 729,
+    "uzbek": "sifat",
+    "english": "quality"
+  },
+  {
+    "id": 730,
+    "uzbek": "miqdor",
+    "english": "quantity"
+  },
+  {
+    "id": 731,
+    "uzbek": "tur",
+    "english": "type / sort"
+  },
+  {
+    "id": 732,
+    "uzbek": "namuna",
+    "english": "sample / model"
+  },
+  {
+    "id": 733,
+    "uzbek": "umumiy",
+    "english": "total / whole"
+  },
+  {
+    "id": 734,
+    "uzbek": "qisman",
+    "english": "partial"
+  },
+  {
+    "id": 735,
+    "uzbek": "mahalliy",
+    "english": "local"
+  },
+  {
+    "id": 736,
+    "uzbek": "xalqaro",
+    "english": "international"
+  },
+  {
+    "id": 737,
+    "uzbek": "global",
+    "english": "global"
+  },
+  {
+    "id": 738,
+    "uzbek": "hudud",
+    "english": "territory / area"
+  },
+  {
+    "id": 739,
+    "uzbek": "chet el",
+    "english": "abroad / foreign country"
+  },
+  {
+    "id": 740,
+    "uzbek": "qit'a",
+    "english": "continent"
+  },
+  {
+    "id": 741,
+    "uzbek": "okean",
+    "english": "ocean"
+  },
+  {
+    "id": 742,
+    "uzbek": "dengiz",
+    "english": "sea"
+  },
+  {
+    "id": 743,
+    "uzbek": "ko'rfaz",
+    "english": "gulf / bay"
+  },
+  {
+    "id": 744,
+    "uzbek": "yarim orol",
+    "english": "peninsula"
+  },
+  {
+    "id": 745,
+    "uzbek": "orol",
+    "english": "island"
+  },
+  {
+    "id": 746,
+    "uzbek": "vulqon",
+    "english": "volcano"
+  },
+  {
+    "id": 747,
+    "uzbek": "zilzila",
+    "english": "earthquake"
+  },
+  {
+    "id": 748,
+    "uzbek": "to'fon",
+    "english": "storm / hurricane"
+  },
+  {
+    "id": 749,
+    "uzbek": "chaqmoq",
+    "english": "lightning"
+  },
+  {
+    "id": 750,
+    "uzbek": "momaqaldiroq",
+    "english": "thunder"
+  },
+  {
+    "id": 751,
+    "uzbek": "bulut",
+    "english": "cloud"
+  },
+  {
+    "id": 752,
+    "uzbek": "tuman",
+    "english": "fog / mist"
+  },
+  {
+    "id": 753,
+    "uzbek": "muz",
+    "english": "ice"
+  },
+  {
+    "id": 754,
+    "uzbek": "bug'",
+    "english": "steam / vapor"
+  },
+  {
+    "id": 755,
+    "uzbek": "havo",
+    "english": "air / weather"
+  },
+  {
+    "id": 756,
+    "uzbek": "atmosfera",
+    "english": "atmosphere"
+  },
+  {
+    "id": 757,
+    "uzbek": "koinot",
+    "english": "universe / space"
+  },
+  {
+    "id": 758,
+    "uzbek": "sayyora",
+    "english": "planet"
+  },
+  {
+    "id": 759,
+    "uzbek": "yulduz",
+    "english": "star"
+  },
+  {
+    "id": 760,
+    "uzbek": "kema",
+    "english": "ship / boat"
+  },
+  {
+    "id": 761,
+    "uzbek": "avtobus",
+    "english": "bus"
+  },
+  {
+    "id": 762,
+    "uzbek": "taksi",
+    "english": "taxi"
+  },
+  {
+    "id": 763,
+    "uzbek": "bekat",
+    "english": "stop (bus/train)"
+  },
+  {
+    "id": 764,
+    "uzbek": "chipta",
+    "english": "ticket"
+  },
+  {
+    "id": 765,
+    "uzbek": "yo'lovchi",
+    "english": "passenger"
+  },
+  {
+    "id": 766,
+    "uzbek": "haydovchi",
+    "english": "driver"
+  },
+  {
+    "id": 767,
+    "uzbek": "tezlik",
+    "english": "speed"
+  },
+  {
+    "id": 768,
+    "uzbek": "harakat",
+    "english": "movement / action"
+  },
+  {
+    "id": 769,
+    "uzbek": "to'xtash",
+    "english": "to stop (action)"
+  },
+  {
+    "id": 770,
+    "uzbek": "dvigatel",
+    "english": "engine"
+  },
+  {
+    "id": 771,
+    "uzbek": "g'ildirak",
+    "english": "wheel"
+  },
+  {
+    "id": 772,
+    "uzbek": "ko'prik",
+    "english": "bridge"
+  },
+  {
+    "id": 773,
+    "uzbek": "tonnel",
+    "english": "tunnel"
+  },
+  {
+    "id": 774,
+    "uzbek": "maydon",
+    "english": "square / area / field"
+  },
+  {
+    "id": 775,
+    "uzbek": "yodgorlik",
+    "english": "monument / memorial"
+  },
+  {
+    "id": 776,
+    "uzbek": "tasvir",
+    "english": "image / representation"
+  },
+  {
+    "id": 777,
+    "uzbek": "kamera",
+    "english": "camera"
+  },
+  {
+    "id": 778,
+    "uzbek": "foto",
+    "english": "photo / picture"
+  },
+  {
+    "id": 779,
+    "uzbek": "video",
+    "english": "video"
+  },
+  {
+    "id": 780,
+    "uzbek": "tarmoq",
+    "english": "network"
+  },
+  {
+    "id": 781,
+    "uzbek": "sayt",
+    "english": "website"
+  },
+  {
+    "id": 782,
+    "uzbek": "elektron pochta",
+    "english": "email"
+  },
+  {
+    "id": 783,
+    "uzbek": "parol",
+    "english": "password"
+  },
+  {
+    "id": 784,
+    "uzbek": "foydalanuvchi",
+    "english": "user"
+  },
+  {
+    "id": 785,
+    "uzbek": "hisob qaydnomasi",
+    "english": "account"
+  },
+  {
+    "id": 786,
+    "uzbek": "ochmoq",
+    "english": "to open / to create"
+  },
+  {
+    "id": 787,
+    "uzbek": "yopmoq",
+    "english": "to close"
+  },
+  {
+    "id": 788,
+    "uzbek": "yuklamoq",
+    "english": "to upload / to download"
+  },
+  {
+    "id": 789,
+    "uzbek": "o'chirmoq",
+    "english": "to delete / to erase"
+  },
+  {
+    "id": 790,
+    "uzbek": "nusxalash",
+    "english": "to copy"
+  },
+  {
+    "id": 791,
+    "uzbek": "qo'yish (pasta)",
+    "english": "to paste"
+  },
+  {
+    "id": 792,
+    "uzbek": "belgilash",
+    "english": "to select / to mark"
+  },
+  {
+    "id": 793,
+    "uzbek": "o'tkazish",
+    "english": "to transfer / to switch"
+  },
+  {
+    "id": 794,
+    "uzbek": "shart",
+    "english": "condition / term"
+  },
+  {
+    "id": 795,
+    "uzbek": "majburiy",
+    "english": "obligatory / mandatory"
+  },
+  {
+    "id": 796,
+    "uzbek": "ixtiyoriy",
+    "english": "optional / voluntary"
+  },
+  {
+    "id": 797,
+    "uzbek": "foyda",
+    "english": "benefit / profit"
+  },
+  {
+    "id": 798,
+    "uzbek": "zarar",
+    "english": "harm / damage / loss"
+  },
+  {
+    "id": 799,
+    "uzbek": "afzallik",
+    "english": "advantage"
+  },
+  {
+    "id": 800,
+    "uzbek": "kamchilik",
+    "english": "disadvantage / flaw"
+  },
+  {
+    "id": 801,
+    "uzbek": "ta'sir",
+    "english": "effect / influence"
+  },
+  {
+    "id": 802,
+    "uzbek": "sababchi",
+    "english": "cause / instigator"
+  },
+  {
+    "id": 803,
+    "uzbek": "oldini olish",
+    "english": "to prevent"
+  },
+  {
+    "id": 804,
+    "uzbek": "hal qilish",
+    "english": "to solve / to resolve"
+  },
+  {
+    "id": 805,
+    "uzbek": "tadbirlar",
+    "english": "measures / events"
+  },
+  {
+    "id": 806,
+    "uzbek": "yig'moq",
+    "english": "to gather / to fold"
+  },
+  {
+    "id": 807,
+    "uzbek": "tarqalmoq",
+    "english": "to spread / to disperse"
+  },
+  {
+    "id": 808,
+    "uzbek": "bog'lamoq",
+    "english": "to tie / to connect"
+  },
+  {
+    "id": 809,
+    "uzbek": "ajratmoq",
+    "english": "to separate / to divide"
+  },
+  {
+    "id": 810,
+    "uzbek": "birlashtirmoq",
+    "english": "to unite / to merge"
+  },
+  {
+    "id": 811,
+    "uzbek": "farqlamoq",
+    "english": "to distinguish / to differentiate"
+  },
+  {
+    "id": 812,
+    "uzbek": "o'xshash",
+    "english": "similar"
+  },
+  {
+    "id": 813,
+    "uzbek": "har xil",
+    "english": "different / various"
+  },
+  {
+    "id": 814,
+    "uzbek": "mos",
+    "english": "suitable / appropriate"
+  },
+  {
+    "id": 815,
+    "uzbek": "nomuvofiq",
+    "english": "unsuitable / inappropriate"
+  },
+  {
+    "id": 816,
+    "uzbek": "samarali",
+    "english": "effective / efficient"
+  },
+  {
+    "id": 817,
+    "uzbek": "befarq",
+    "english": "indifferent"
+  },
+  {
+    "id": 818,
+    "uzbek": "g'amxo'r",
+    "english": "caring"
+  },
+  {
+    "id": 819,
+    "uzbek": "e'tibor",
+    "english": "attention / consideration"
+  },
+  {
+    "id": 820,
+    "uzbek": "qiziq",
+    "english": "funny / interesting"
+  },
+  {
+    "id": 821,
+    "uzbek": "hayajon",
+    "english": "excitement / emotion"
+  },
+  {
+    "id": 822,
+    "uzbek": "xotira",
+    "english": "memory"
+  },
+  {
+    "id": 823,
+    "uzbek": "aqida",
+    "english": "dogma / doctrine"
+  },
+  {
+    "id": 824,
+    "uzbek": "ma'naviyat",
+    "english": "spirituality / morality"
+  },
+  {
+    "id": 825,
+    "uzbek": "urf-odat",
+    "english": "custom / tradition"
+  },
+  {
+    "id": 826,
+    "uzbek": "ibrat",
+    "english": "lesson / example"
+  },
+  {
+    "id": 827,
+    "uzbek": "qadriyat",
+    "english": "value"
+  },
+  {
+    "id": 828,
+    "uzbek": "ehtirom",
+    "english": "respect / reverence"
+  },
+  {
+    "id": 829,
+    "uzbek": "kamtarin",
+    "english": "humble / modest"
+  },
+  {
+    "id": 830,
+    "uzbek": "mag'rur",
+    "english": "proud / arrogant"
+  },
+  {
+    "id": 831,
+    "uzbek": "saodat",
+    "english": "bliss / fortune"
+  },
+  {
+    "id": 832,
+    "uzbek": "gullab-yashnash",
+    "english": "flourishing / prosperity"
+  },
+  {
+    "id": 833,
+    "uzbek": "kambag'allik",
+    "english": "poverty"
+  },
+  {
+    "id": 834,
+    "uzbek": "boylik",
+    "english": "wealth / richness"
+  },
+  {
+    "id": 835,
+    "uzbek": "taraqqiyot",
+    "english": "progress / advancement"
+  },
+  {
+    "id": 836,
+    "uzbek": "tanazzul",
+    "english": "decline / decay"
+  },
+  {
+    "id": 837,
+    "uzbek": "uzoq muddatli",
+    "english": "long-term"
+  },
+  {
+    "id": 838,
+    "uzbek": "qisqa muddatli",
+    "english": "short-term"
+  },
+  {
+    "id": 839,
+    "uzbek": "strategik",
+    "english": "strategic"
+  },
+  {
+    "id": 840,
+    "uzbek": "taktik",
+    "english": "tactical"
+  },
+  {
+    "id": 841,
+    "uzbek": "xavfsizlik",
+    "english": "security"
+  },
+  {
+    "id": 842,
+    "uzbek": "himoyalash",
+    "english": "to protect"
+  },
+  {
+    "id": 843,
+    "uzbek": "hujjat",
+    "english": "document"
+  },
+  {
+    "id": 844,
+    "uzbek": "daftar",
+    "english": "notebook"
+  },
+  {
+    "id": 845,
+    "uzbek": "xarita",
+    "english": "map"
+  },
+  {
+    "id": 846,
+    "uzbek": "globus",
+    "english": "globe"
+  },
+  {
+    "id": 847,
+    "uzbek": "yo'ldosh",
+    "english": "satellite"
+  },
+  {
+    "id": 848,
+    "uzbek": "tadbir",
+    "english": "event / measure"
+  },
+  {
+    "id": 849,
+    "uzbek": "maroqli",
+    "english": "enjoyable / pleasant"
+  },
+  {
+    "id": 850,
+    "uzbek": "ko'ngilsiz",
+    "english": "unpleasant"
+  },
+  {
+    "id": 851,
+    "uzbek": "ta'sirli",
+    "english": "impressive / effective"
+  },
+  {
+    "id": 852,
+    "uzbek": "oddiy",
+    "english": "simple / common"
+  },
+  {
+    "id": 853,
+    "uzbek": "sermazmun",
+    "english": "meaningful / rich (content)"
+  },
+  {
+    "id": 854,
+    "uzbek": "sarasiz",
+    "english": "meaningless / absurd"
+  },
+  {
+    "id": 855,
+    "uzbek": "samimiy",
+    "english": "sincere"
+  },
+  {
+    "id": 856,
+    "uzbek": "qalbaki",
+    "english": "fake / false"
+  },
+  {
+    "id": 857,
+    "uzbek": "ishonchli",
+    "english": "reliable / trustworthy"
+  },
+  {
+    "id": 858,
+    "uzbek": "shubhali",
+    "english": "suspicious"
+  },
+  {
+    "id": 859,
+    "uzbek": "tanqidiy",
+    "english": "critical"
+  },
+  {
+    "id": 860,
+    "uzbek": "ijobiy",
+    "english": "positive"
+  },
+  {
+    "id": 861,
+    "uzbek": "salbiy",
+    "english": "negative"
+  },
+  {
+    "id": 862,
+    "uzbek": "neytral",
+    "english": "neutral"
+  },
+  {
+    "id": 863,
+    "uzbek": "umumiy",
+    "english": "general"
+  },
+  {
+    "id": 864,
+    "uzbek": "xususiy",
+    "english": "private / particular"
+  },
+  {
+    "id": 865,
+    "uzbek": "kashfiyot",
+    "english": "discovery / invention"
+  },
+  {
+    "id": 866,
+    "uzbek": "ixtiro",
+    "english": "invention"
+  },
+  {
+    "id": 867,
+    "uzbek": "amaliyot",
+    "english": "practice / procedure"
+  },
+  {
+    "id": 868,
+    "uzbek": "nazariya",
+    "english": "theory"
+  },
+  {
+    "id": 869,
+    "uzbek": "mantiq",
+    "english": "logic"
+  },
+  {
+    "id": 870,
+    "uzbek": "hissiyot",
+    "english": "feeling / emotion"
+  },
+  {
+    "id": 871,
+    "uzbek": "anglash",
+    "english": "to realize / to perceive"
+  },
+  {
+    "id": 872,
+    "uzbek": "e'tibor bermoq",
+    "english": "to pay attention"
+  },
+  {
+    "id": 873,
+    "uzbek": "qarama-qarshi",
+    "english": "opposite / contrary"
+  },
+  {
+    "id": 874,
+    "uzbek": "qo'llab-quvvatlash",
+    "english": "to support / to back up"
+  },
+  {
+    "id": 875,
+    "uzbek": "qarshilik",
+    "english": "resistance / opposition"
+  },
+  {
+    "id": 876,
+    "uzbek": "siyosat",
+    "english": "policy"
+  },
+  {
+    "id": 877,
+    "uzbek": "iqtisodiyot",
+    "english": "economy"
+  },
+  {
+    "id": 878,
+    "uzbek": "moliya",
+    "english": "finance"
+  },
+  {
+    "id": 879,
+    "uzbek": "savdo",
+    "english": "trade / commerce"
+  },
+  {
+    "id": 880,
+    "uzbek": "qishloq xo'jaligi",
+    "english": "agriculture"
+  },
+  {
+    "id": 881,
+    "uzbek": "sanoat",
+    "english": "industry"
+  },
+  {
+    "id": 882,
+    "uzbek": "tabiat",
+    "english": "nature"
+  },
+  {
+    "id": 883,
+    "uzbek": "atrof-muhit",
+    "english": "environment"
+  },
+  {
+    "id": 884,
+    "uzbek": "ifloslanish",
+    "english": "pollution"
+  },
+  {
+    "id": 885,
+    "uzbek": "resurs",
+    "english": "resource"
+  },
+  {
+    "id": 886,
+    "uzbek": "energiyadan foydalanish",
+    "english": "energy consumption"
+  },
+  {
+    "id": 887,
+    "uzbek": "tiklanadigan",
+    "english": "renewable"
+  },
+  {
+    "id": 888,
+    "uzbek": "qazilma",
+    "english": "fossil / excavation"
+  },
+  {
+    "id": 889,
+    "uzbek": "biologik",
+    "english": "biological"
+  },
+  {
+    "id": 890,
+    "uzbek": "ekologik",
+    "english": "ecological"
+  },
+  {
+    "id": 891,
+    "uzbek": "hayvonot dunyosi",
+    "english": "fauna / animal kingdom"
+  },
+  {
+    "id": 892,
+    "uzbek": "o'simlik dunyosi",
+    "english": "flora / plant kingdom"
+  },
+  {
+    "id": 893,
+    "uzbek": "o'simlik",
+    "english": "plant"
+  },
+  {
+    "id": 894,
+    "uzbek": "ildiz",
+    "english": "root"
+  },
+  {
+    "id": 895,
+    "uzbek": "barg",
+    "english": "leaf"
+  },
+  {
+    "id": 896,
+    "uzbek": "g'uncha",
+    "english": "bud"
+  },
+  {
+    "id": 897,
+    "uzbek": "urug'",
+    "english": "seed"
+  },
+  {
+    "id": 898,
+    "uzbek": "hosil",
+    "english": "harvest / yield"
+  },
+  {
+    "id": 899,
+    "uzbek": "dehqon",
+    "english": "peasant / farmer"
+  },
+  {
+    "id": 900,
+    "uzbek": "sug'orish",
+    "english": "irrigation / watering"
+  },
+  {
+    "id": 901,
+    "uzbek": "tuproq",
+    "english": "soil / earth"
+  },
+  {
+    "id": 902,
+    "uzbek": "o'g'it",
+    "english": "fertilizer"
+  },
+  {
+    "id": 903,
+    "uzbek": "zararkunanda",
+    "english": "pest"
+  },
+  {
+    "id": 904,
+    "uzbek": "davr",
+    "english": "era / period"
+  },
+  {
+    "id": 905,
+    "uzbek": "asir",
+    "english": "century"
+  },
+  {
+    "id": 906,
+    "uzbek": "miloddan avvalgi",
+    "english": "B.C. (Before Christ)"
+  },
+  {
+    "id": 907,
+    "uzbek": "milodiy",
+    "english": "A.D. (Anno Domini)"
+  },
+  {
+    "id": 908,
+    "uzbek": "o'rta asrlar",
+    "english": "Middle Ages"
+  },
+  {
+    "id": 909,
+    "uzbek": "yangilik",
+    "english": "news / novelty"
+  },
+  {
+    "id": 910,
+    "uzbek": "qo'shish",
+    "english": "to add"
+  },
+  {
+    "id": 911,
+    "uzbek": "olib tashlash",
+    "english": "to remove"
+  },
+  {
+    "id": 912,
+    "uzbek": "birlashtirmoq",
+    "english": "to join / to combine"
+  },
+  {
+    "id": 913,
+    "uzbek": "tez-tez",
+    "english": "frequently"
+  },
+  {
+    "id": 914,
+    "uzbek": "kamdan-kam",
+    "english": "rarely"
+  },
+  {
+    "id": 915,
+    "uzbek": "odatda",
+    "english": "usually"
+  },
+  {
+    "id": 916,
+    "uzbek": "vaqtincha",
+    "english": "temporarily"
+  },
+  {
+    "id": 917,
+    "uzbek": "yaxshilab",
+    "english": "thoroughly / well"
+  },
+  {
+    "id": 918,
+    "uzbek": "sirtqi",
+    "english": "superficial"
+  },
+  {
+    "id": 919,
+    "uzbek": "yashirin",
+    "english": "secret / hidden"
+  },
+  {
+    "id": 920,
+    "uzbek": "oshkor",
+    "english": "open / public"
+  },
+  {
+    "id": 921,
+    "uzbek": "qiyin",
+    "english": "difficult / hard"
+  },
+  {
+    "id": 922,
+    "uzbek": "oson",
+    "english": "easy"
+  },
+  {
+    "id": 923,
+    "uzbek": "mukammal",
+    "english": "perfect / excellent"
+  },
+  {
+    "id": 924,
+    "uzbek": "nuqsonli",
+    "english": "flawed / defective"
+  },
+  {
+    "id": 925,
+    "uzbek": "qalb",
+    "english": "soul / heart"
+  },
+  {
+    "id": 926,
+    "uzbek": "ruh",
+    "english": "spirit / ghost"
+  },
+  {
+    "id": 927,
+    "uzbek": "tana",
+    "english": "body"
+  },
+  {
+    "id": 928,
+    "uzbek": "tirik",
+    "english": "alive"
+  },
+  {
+    "id": 929,
+    "uzbek": "o'lik",
+    "english": "dead"
+  },
+  {
+    "id": 930,
+    "uzbek": "sokin",
+    "english": "calm / quiet"
+  },
+  {
+    "id": 931,
+    "uzbek": "bezovta",
+    "english": "disturbed / anxious"
+  },
+  {
+    "id": 932,
+    "uzbek": "chora-tadbirlar",
+    "english": "measures / steps"
+  },
+  {
+    "id": 933,
+    "uzbek": "harakat qilish",
+    "english": "to act / to try"
+  },
+  {
+    "id": 934,
+    "uzbek": "kutish",
+    "english": "to wait / to expect"
+  },
+  {
+    "id": 935,
+    "uzbek": "tasavvur",
+    "english": "imagination / concept"
+  },
+  {
+    "id": 936,
+    "uzbek": "haqiqat",
+    "english": "reality / truth"
+  },
+  {
+    "id": 937,
+    "uzbek": "yaxshilik",
+    "english": "kindness / good deed"
+  },
+  {
+    "id": 938,
+    "uzbek": "yomonlik",
+    "english": "evil / bad deed"
+  },
+  {
+    "id": 939,
+    "uzbek": "do'stlik",
+    "english": "friendship"
+  },
+  {
+    "id": 940,
+    "uzbek": "dushmanlik",
+    "english": "enmity / hostility"
+  },
+  {
+    "id": 941,
+    "uzbek": "hurmat",
+    "english": "respect"
+  },
+  {
+    "id": 942,
+    "uzbek": "haqorat",
+    "english": "insult"
+  },
+  {
+    "id": 943,
+    "uzbek": "qo'llash",
+    "english": "to apply / to use"
+  },
+  {
+    "id": 944,
+    "uzbek": "rad etish",
+    "english": "to reject"
+  },
+  {
+    "id": 945,
+    "uzbek": "o'rnatish",
+    "english": "to install / to set up"
+  },
+  {
+    "id": 946,
+    "uzbek": "o'chirish",
+    "english": "to turn off / to extinguish"
+  },
+  {
+    "id": 947,
+    "uzbek": "yoqish",
+    "english": "to turn on / to light"
+  },
+  {
+    "id": 948,
+    "uzbek": "ko'rib chiqish",
+    "english": "to review / to consider"
+  },
+  {
+    "id": 949,
+    "uzbek": "davom etish",
+    "english": "to continue"
+  },
+  {
+    "id": 950,
+    "uzbek": "birgalikda",
+    "english": "jointly / together"
+  },
+  {
+    "id": 951,
+    "uzbek": "shaxs",
+    "english": "person / individual"
+  },
+  {
+    "id": 952,
+    "uzbek": "guruh",
+    "english": "group"
+  },
+  {
+    "id": 953,
+    "uzbek": "ko'pchilik",
+    "english": "majority"
+  },
+  {
+    "id": 954,
+    "uzbek": "ozchilik",
+    "english": "minority"
+  },
+  {
+    "id": 955,
+    "uzbek": "tizim",
+    "english": "system"
+  },
+  {
+    "id": 956,
+    "uzbek": "jarayon",
+    "english": "process"
+  },
+  {
+    "id": 957,
+    "uzbek": "bosqich",
+    "english": "stage / phase"
+  },
+  {
+    "id": 958,
+    "uzbek": "nuqta",
+    "english": "point / dot"
+  },
+  {
+    "id": 959,
+    "uzbek": "chiziq",
+    "english": "line"
+  },
+  {
+    "id": 960,
+    "uzbek": "doira",
+    "english": "circle"
+  },
+  {
+    "id": 961,
+    "uzbek": "kvadrat",
+    "english": "square"
+  },
+  {
+    "id": 962,
+    "uzbek": "uchburchak",
+    "english": "triangle"
+  },
+  {
+    "id": 963,
+    "uzbek": "shakl",
+    "english": "shape / form"
+  },
+  {
+    "id": 964,
+    "uzbek": "o'lcham",
+    "english": "size"
+  },
+  {
+    "id": 965,
+    "uzbek": "o'zaro",
+    "english": "mutual / reciprocal"
+  },
+  {
+    "id": 966,
+    "uzbek": "umumiy",
+    "english": "shared / total"
+  },
+  {
+    "id": 967,
+    "uzbek": "shartli",
+    "english": "conditional"
+  },
+  {
+    "id": 968,
+    "uzbek": "mutlaq",
+    "english": "absolute"
+  },
+  {
+    "id": 969,
+    "uzbek": "nisbiy",
+    "english": "relative"
+  },
+  {
+    "id": 970,
+    "uzbek": "erishmoq",
+    "english": "to achieve / to reach"
+  },
+  {
+    "id": 971,
+    "uzbek": "taslim bo'lmoq",
+    "english": "to give up / surrender"
+  },
+  {
+    "id": 972,
+    "uzbek": "kuchli",
+    "english": "strong"
+  },
+  {
+    "id": 973,
+    "uzbek": "zaif",
+    "english": "weak"
+  },
+  {
+    "id": 974,
+    "uzbek": "yuqori",
+    "english": "high / upper"
+  },
+  {
+    "id": 975,
+    "uzbek": "quyi",
+    "english": "lower / inferior"
+  },
+  {
+    "id": 976,
+    "uzbek": "cheksiz",
+    "english": "infinite / boundless"
+  },
+  {
+    "id": 977,
+    "uzbek": "cheklangan",
+    "english": "limited"
+  },
+  {
+    "id": 978,
+    "uzbek": "o'zgaruvchan",
+    "english": "variable / changeable"
+  },
+  {
+    "id": 979,
+    "uzbek": "o'zgarmas",
+    "english": "constant / unchangeable"
+  },
+  {
+    "id": 980,
+    "uzbek": "muhim",
+    "english": "crucial / vital"
+  },
+  {
+    "id": 981,
+    "uzbek": "sentyabr",
+    "english": "September"
+  },
+  {
+    "id": 982,
+    "uzbek": "oktyabr",
+    "english": "October"
+  },
+  {
+    "id": 983,
+    "uzbek": "noyabr",
+    "english": "November"
+  },
+  {
+    "id": 984,
+    "uzbek": "dekabr",
+    "english": "December"
+  },
+  {
+    "id": 985,
+    "uzbek": "dasturchi",
+    "english": "programmer / developer"
+  },
+  {
+    "id": 986,
+    "uzbek": "kod",
+    "english": "code"
+  },
+  {
+    "id": 987,
+    "uzbek": "ma'lumotlar bazasi",
+    "english": "database"
+  },
+  {
+    "id": 988,
+    "uzbek": "server",
+    "english": "server"
+  },
+  {
+    "id": 989,
+    "uzbek": "mijoz",
+    "english": "client / customer"
+  },
+  {
+    "id": 990,
+    "uzbek": "tez",
+    "english": "fast"
+  },
+  {
+    "id": 991,
+    "uzbek": "xato",
+    "english": "bug / error"
+  },
+  {
+    "id": 992,
+    "uzbek": "loyihalashtirish",
+    "english": "designing / planning"
+  },
+  {
+    "id": 993,
+    "uzbek": "amalga oshirish",
+    "english": "implementation"
+  },
+  {
+    "id": 994,
+    "uzbek": "sinov",
+    "english": "test"
+  },
+  {
+    "id": 995,
+    "uzbek": "chiqarish",
+    "english": "release / launch"
+  },
+  {
+    "id": 996,
+    "uzbek": "yangilash",
+    "english": "update"
+  },
+  {
+    "id": 997,
+    "uzbek": "o'chirish",
+    "english": "delete"
+  },
+  {
+    "id": 998,
+    "uzbek": "ulash",
+    "english": "connect / link"
+  },
+  {
+    "id": 999,
+    "uzbek": "uzish",
+    "english": "disconnect"
+  },
+  {
+    "id": 1000,
+    "uzbek": "samaradorlik",
+    "english": "efficiency / productivity"
+  },
+  {
+    "id": 1001,
+    "uzbek": "maqsad",
+    "english": "objective / aim"
+  },
+  {
+    "id": 1002,
+    "uzbek": "qo'llab-quvvatlash",
+    "english": "support"
+  }
+]
